@@ -1,5 +1,11 @@
 {
   "en": {
+    "SEO": {
+      "title": "Halim Shabalout | Full-Stack Software Engineer",
+      "description": "Halim Shabalout is a Full-Stack Software Engineer based in Jeddah, Saudi Arabia, specializing in TypeScript, Next.js, React, NestJS, Node.js, and AI-powered web applications.",
+      "ogTitle": "Halim Shabalout | Software Engineer",
+      "ogDescription": "Explore the portfolio of Halim Shabalout, building modern web applications, scalable systems, and AI-powered solutions."
+    },
     "Navbar": {
       "about": "About",
       "stack": "Tech Stack",
@@ -251,6 +257,12 @@
     }
   },
   "ar": {
+    "SEO": {
+      "title": "عبدالحليم شبلوط | مهندس برمجيات ومطور Full-Stack",
+      "description": "عبدالحليم شبلوط، مهندس برمجيات في جدة، متخصص في تطوير تطبيقات الويب باستخدام TypeScript وNext.js وReact وNestJS، وبناء الأنظمة المتكاملة وحلول الذكاء الاصطناعي.",
+      "ogTitle": "عبدالحليم شبلوط | مهندس برمجيات",
+      "ogDescription": "تعرّف على أعمال وخبرات عبدالحليم شبلوط في هندسة البرمجيات وتطوير تطبيقات الويب والأنظمة المتكاملة وحلول الذكاء الاصطناعي."
+    },
     "Navbar": {
       "about": "نبذة عني",
       "stack": "التقنيات",
@@ -502,6 +514,12 @@
     }
   },
   "tr": {
+    "SEO": {
+      "title": "Halim Shabalout | Full-Stack Yazılım Mühendisi",
+      "description": "Cidde, Suudi Arabistan'da yaşayan Halim Shabalout; TypeScript, Next.js, React, NestJS, Node.js ve yapay zekâ destekli web uygulamaları konusunda uzmanlaşmış bir yazılım mühendisidir.",
+      "ogTitle": "Halim Shabalout | Yazılım Mühendisi",
+      "ogDescription": "Halim Shabalout'un modern web uygulamaları, ölçeklenebilir sistemler ve yapay zekâ çözümleri üzerine çalışmalarını keşfedin."
+    },
     "Navbar": {
       "about": "Hakkımda",
       "stack": "Teknolojiler",
@@ -753,6 +771,12 @@
     }
   },
   "de": {
+    "SEO": {
+      "title": "Halim Shabalout | Full-Stack Softwareentwickler",
+      "description": "Halim Shabalout ist Softwareentwickler in Dschidda, Saudi-Arabien. Er spezialisiert sich auf TypeScript, Next.js, React, NestJS, Node.js und KI-gestützte Webanwendungen.",
+      "ogTitle": "Halim Shabalout | Softwareentwickler",
+      "ogDescription": "Entdecken Sie das Portfolio von Halim Shabalout mit modernen Webanwendungen, skalierbaren Systemen und KI-gestützten Lösungen."
+    },
     "Navbar": {
       "about": "Über mich",
       "stack": "Technologien",
@@ -1004,6 +1028,12 @@
     }
   },
   "es": {
+    "SEO": {
+      "title": "Halim Shabalout | Ingeniero de Software Full-Stack",
+      "description": "Halim Shabalout es ingeniero de software en Yeda, Arabia Saudita, especializado en TypeScript, Next.js, React, NestJS, Node.js y aplicaciones web impulsadas por inteligencia artificial.",
+      "ogTitle": "Halim Shabalout | Ingeniero de Software",
+      "ogDescription": "Descubre el portafolio de Halim Shabalout, con proyectos de aplicaciones web modernas, sistemas escalables y soluciones basadas en inteligencia artificial."
+    },
     "Navbar": {
       "about": "Sobre mí",
       "stack": "Tecnologías",

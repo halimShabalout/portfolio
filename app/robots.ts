@@ -1,3 +1,4 @@
+
 import type { MetadataRoute } from "next";
 
 const baseUrl = "https://halim-portfolio.vercel.app";
@@ -9,5 +10,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
     },
     sitemap: `${baseUrl}/sitemap.xml`,
+    host: baseUrl,
   };
 }
