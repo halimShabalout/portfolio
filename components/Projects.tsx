@@ -15,7 +15,6 @@ const projectKeys: Record<string, string> = {
   "Makkah Orthodontist": "makkahOrthodontist",
   "Bonian Alfakhamah": "bonianAlfakhamah",
   PixelForge: "pixelForge",
-  Imaginov: "imaginov",
 };
 
 const statusKeys: Record<string, string> = {
@@ -68,10 +67,8 @@ export default function Projects() {
                 : undefined;
 
             const name = translatedProject?.name || project.name;
-
             const description =
               translatedProject?.description || project.description;
-
             const href = translatedProject?.href || project.href;
 
             const tags = Array.isArray(translatedProject?.tags)
@@ -85,9 +82,9 @@ export default function Projects() {
                 ? t(`statuses.${statusKey}`)
                 : translatedProject?.status || project.status;
 
-            const isActive = ["Live", "Active Development"].includes(
-              project.status,
-            );
+            const isActive =
+              statusKey === "live" ||
+              statusKey === "activeDevelopment";
 
             const card = (
               <motion.div

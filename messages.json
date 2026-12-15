@@ -1,10 +1,10 @@
 {
   "en": {
     "SEO": {
-      "title": "Halim Shabalout | Full-Stack Software Engineer",
-      "description": "Halim Shabalout is a Full-Stack Software Engineer based in Jeddah, Saudi Arabia, specializing in TypeScript, Next.js, React, NestJS, Node.js, and AI-powered web applications.",
+      "title": "Halim Shabalout | Software Engineer & Full-Stack Developer",
+      "description": "Halim Shabalout, a software engineer in Jeddah specializing in web application development with TypeScript, Next.js, React and NestJS, building integrated systems and AI solutions.",
       "ogTitle": "Halim Shabalout | Software Engineer",
-      "ogDescription": "Explore the portfolio of Halim Shabalout, building modern web applications, scalable systems, and AI-powered solutions."
+      "ogDescription": "Explore the work and experience of Halim Shabalout in software engineering, web application development, integrated systems and AI solutions."
     },
     "Navbar": {
       "about": "About",
@@ -14,33 +14,33 @@
       "achievements": "Achievements",
       "contact": "Contact",
       "resume": "Resume",
-      "toggleMenu": "Open menu",
+      "toggleMenu": "Toggle menu",
       "brandName": "Halim Shabalout"
     },
     "Hero": {
       "name": "Halim Shabalout",
       "title": "Software Engineer",
-      "subtitle": "Full-Stack Developer",
-      "status": "Open to Opportunities",
-      "yearsOfExperience": "4+ Years",
+      "subtitle": "Full-Stack Development | Digital Transformation & Business Solutions | Artificial Intelligence",
+      "status": "Open to professional opportunities",
+      "yearsOfExperience": "4+ years",
       "location": "Jeddah, Saudi Arabia",
-      "heroBio": "Software Engineer focused on designing and developing web applications and integrated systems, turning business needs into practical, scalable software solutions. I care about building reliable products that combine engineering quality with ease of use, while leveraging AI technologies to create more efficient and effective solutions.",
-      "letsTalk": "Let's Talk",
-      "downloadCV": "Download CV",
-      "downloadLabel": "Download Halim Shabalout's CV",
+      "heroBio": "Software engineer with over 4 years of experience building integrated web applications, digital products and business solutions. I help companies turn their operational needs and challenges into practical digital solutions, from developing custom applications and systems to automating workflows and supporting digital transformation. I focus on understanding the problem, choosing the right technical solution and delivering reliable, scalable products that create real business value, while exploring how AI can be used to build smarter solutions.",
+      "letsTalk": "Let's talk",
+      "downloadCV": "Download Resume",
+      "downloadLabel": "Download Halim Shabalout's resume",
       "githubLabel": "Visit my GitHub profile",
       "linkedinLabel": "Visit my LinkedIn profile",
-      "emailLabel": "Send me an email",
+      "emailLabel": "Email me",
       "scrollLabel": "Scroll to the About section"
     },
     "About": {
-      "title": "About Me",
-      "summary": "Full-Stack Software Engineer with over 4 years of experience building and developing web solutions using TypeScript, Next.js, React, Node.js, and NestJS. Experienced in developing RESTful APIs, designing backend systems, and building modern applications that are scalable and maintainable. Interested in integrating AI technologies into web applications and developing practical solutions that meet business needs.",
-      "description": "I believe good software is about more than writing code that works; it requires building reliable, maintainable solutions that deliver real value to users and businesses. I enjoy working across different areas of software development, from backend system design and API engineering to building modern user interfaces. I continuously work to improve my skills and explore modern technologies, particularly in artificial intelligence.",
+      "title": "About",
+      "summary": "Software engineer with over 4 years of experience in full-stack development, digital products and business solutions. I work with TypeScript, JavaScript, React, Next.js, Node.js and NestJS to build web applications, backend systems and software solutions that help companies improve their operations and efficiency. I enjoy combining engineering expertise with an understanding of business needs, and exploring the practical potential of AI in product development and digital solutions.",
+      "description": "I believe a software engineer's role goes beyond writing code: it starts with understanding the problem and the needs of the business, then choosing the right solution and turning it into a reliable, scalable digital product. I enjoy working across the different stages of software development, from requirements analysis and backend and database design to building user interfaces and integrating services. I am also interested in digital transformation, process automation and the use of modern technologies, including AI, to create solutions that deliver real value to businesses and users. I continually work on improving my technical skills and broadening my expertise in software engineering and digital solutions.",
       "education": {
         "title": "Education",
-        "school": "Fırat University — Elazığ, Türkiye",
-        "degree": "Bachelor's Degree in Software Engineering",
+        "school": "Fırat University — Elazığ, Turkey",
+        "degree": "B.Sc. in Software Engineering",
         "dates": "2018 – 2022"
       },
       "languages": {
@@ -75,7 +75,7 @@
         "Frontend": "Frontend Development",
         "Backend": "Backend Development",
         "Database & ORM": "Databases & ORMs",
-        "DevOps & Cloud": "DevOps & Cloud",
+        "DevOps & Cloud": "Infrastructure & Cloud Services",
         "Practices": "Engineering Practices & Standards",
         "Other": "Other Technologies & Tools"
       }
@@ -84,75 +84,75 @@
       "title": "Professional Experience",
       "projectsTitle": "Related Projects",
       "projectTypes": {
-        "product": "Commercial Product",
-        "personal": "Personal Project",
-        "private": "Private Project"
+        "product": "Commercial product",
+        "personal": "Personal project",
+        "private": "Private project"
       },
       "jobs": {
         "freelance": {
           "role": "Freelance Software Developer & Independent Projects",
-          "company": "Freelance",
+          "company": "Self-employed",
           "website": null,
           "location": "Jeddah, Saudi Arabia",
           "dates": "September 2024 – Present",
           "projects": [],
           "points": [
-            "Designed and developed full-stack web applications, from requirements analysis and technical architecture design to development, testing, and deployment.",
-            "Used AI tools, large language models (LLMs), and prompt engineering to improve software development workflows, accelerate feature development, and assist with debugging and technical research.",
-            "Developed Imaginov, an independent AI-powered SaaS project, using NestJS for the backend and Next.js for the frontend."
+            "Design and develop integrated web applications, covering user interfaces, backend services and APIs, to deliver scalable and maintainable solutions.",
+            "Use AI tools, large language models (LLMs) and prompt engineering to boost development productivity, speed up task delivery and improve analysis and technical problem-solving.",
+            "Work on independent software projects and turn technical ideas from early stages into practical products, with a focus on continuous learning, skill development and keeping up with modern technologies."
           ]
         },
         "aarti": {
           "role": "Software Engineer",
           "company": "Aarti Muhendislik",
           "website": "https://aartimuhendislik.com/index-en.html",
-          "location": "Mersin, Türkiye",
+          "location": "Mersin, Turkey",
           "dates": "October 2023 – September 2024",
           "projects": [
             {
               "name": "Intel 50001",
-              "description": "An energy management software system based on the ISO 50001 standard, enabling organizations to monitor energy consumption, analyze data, and identify opportunities to improve efficiency and reduce costs.",
+              "description": "An energy management system based on the ISO 50001 standard, enabling organizations to monitor energy consumption, analyze data and identify opportunities to improve efficiency and cut costs.",
               "url": null,
               "type": "private"
             }
           ],
           "points": [
-            "Developed an energy management system for Esan, a subsidiary of the Eczacıbaşı Group, by building RESTful APIs with Laravel and interactive dashboards using React.js and Redux.",
-            "Configured the development environment with Docker, helping reduce environment setup issues and accelerate the onboarding of new developers.",
-            "Designed and implemented new features that improved monitoring system performance and the reliability of industrial energy data."
+            "Developed an energy management system for Esan, part of the Eczacıbaşı Group, building RESTful APIs with Laravel and interactive dashboards with React.js and Redux.",
+            "Set up the development environment with Docker, reducing environment setup issues and speeding up onboarding of new developers.",
+            "Designed and implemented new features that improved the performance of monitoring systems and the reliability of industrial energy data."
           ]
         },
         "paracim": {
           "role": "Software Project Manager",
           "company": "Paracim",
           "website": "https://paracim.com.tr/",
-          "location": "Konya, Türkiye",
+          "location": "Konya, Turkey",
           "dates": "May 2023 – September 2023",
           "projects": [
             {
               "name": "Tahsilate",
-              "description": "An electronic payment collection platform providing online payment solutions, including Virtual POS.",
+              "description": "An online payment collection platform offering internet payment solutions, including a Virtual POS service.",
               "url": "https://tahsilate.com/",
               "type": "product"
             }
           ],
           "points": [
-            "Led the software development effort and contributed to rebuilding the Virtual POS platform from the ground up using Laravel and Vue.js, through to the launch of the new version.",
-            "Organized and distributed development tasks among team members and monitored their execution, while coordinating technical requirements and project development milestones.",
-            "Contributed to developing APIs and integrating them with payment services, as well as testing the system and resolving issues to ensure stability."
+            "Led the software side of the project and contributed to rebuilding the Virtual POS platform from scratch with Laravel and Vue.js, through to the launch of the new version.",
+            "Organized and assigned development tasks among team members and tracked their delivery, while coordinating technical requirements and project phases.",
+            "Contributed to developing APIs and integrating them with payment services, and tested the system and resolved issues to ensure its stability."
           ]
         },
         "logicalDefense": {
           "role": "Full-Stack Developer",
           "company": "Logical Defense",
           "website": "https://www.logdef.com/",
-          "location": "Elazığ, Türkiye",
+          "location": "Elazığ, Turkey",
           "dates": "April 2022 – April 2023",
           "projects": [],
           "points": [
-            "Designed and developed a comprehensive e-learning platform for managing lessons, exams, and assignments, using Laravel 8 for the backend and Angular 14 for the frontend.",
-            "Designed and documented RESTful APIs to support real-time content delivery and track user progress.",
-            "Delivered website projects for clients using WordPress, developing custom themes and integrating the required plugins."
+            "Designed and developed an integrated e-learning platform for managing lessons, exams and assignments, using Laravel 8 for the backend and Angular 14 for the frontend.",
+            "Designed and documented RESTful APIs to support real-time content delivery and tracking of user progress.",
+            "Built client websites with WordPress, developing custom themes and integrating the required plugins."
           ]
         }
       }
@@ -162,14 +162,14 @@
       "viewProject": "View {name} project",
       "statuses": {
         "live": "Live",
-        "activeDevelopment": "In Development",
+        "activeDevelopment": "In development",
         "private": "Private"
       },
       "items": {
         "jeddahMarble": {
           "name": "Jeddah Marble",
           "href": "https://jeddahmarble.com/",
-          "description": "A comprehensive digital platform for a marble supply company, built with Next.js, NestJS, PostgreSQL, and Prisma. It includes a custom content and product management system, responsive interfaces, and communication integrations that make it easier to receive customer inquiries.",
+          "description": "Developed a digital platform for a marble supply company using Next.js, NestJS, PostgreSQL and Prisma. The platform includes a front end showcasing products and services, a custom system for managing content and products, and communication integrations that make it easier to receive customer inquiries.",
           "tags": [
             "Next.js",
             "NestJS",
@@ -180,7 +180,7 @@
         "etimadPoint": {
           "name": "Etimad Point",
           "href": "https://etimadpoint.cloud/ar",
-          "description": "An integrated business platform designed and developed with Next.js, NestJS, and MySQL, featuring responsive user interfaces, RESTful APIs, and a scalable backend architecture to support digital content and business workflows.",
+          "description": "Designed and developed a business platform with Next.js, NestJS and MySQL, building responsive user interfaces and RESTful APIs, along with a backend that supports content management and business operations in both Arabic and English.",
           "tags": [
             "Next.js",
             "NestJS",
@@ -190,9 +190,9 @@
           ]
         },
         "makkahOrthodontist": {
-          "name": "Makkah Orthodontist",
+          "name": "Dr. Ayman Zain – Orthodontist",
           "href": "https://makkahorthodontist.com/ar",
-          "description": "A website for a specialized orthodontic center, developed with Next.js and support for Arabic and English. It includes service and doctor information pages, visual content, and SEO and performance optimizations to help patients access information and services.",
+          "description": "Developed an informational website for Dr. Ayman Zain, an orthodontist, using Next.js with Arabic and English support. The site presents the doctor's background and experience, orthodontic services and treatment options, along with an FAQ section, a blog, and a contact and consultation booking system.",
           "tags": [
             "Next.js",
             "Responsive Design",
@@ -201,31 +201,23 @@
           ]
         },
         "bonianAlfakhamah": {
-          "name": "Bonian Al Fakh amah",
+          "name": "Bonian Alfakhamah",
           "href": "https://bonianalfakhamah.com/",
-          "description": "A complete website for a company operating in the construction and real estate sectors, including website design and development and content management system integration.",
+          "description": "Designed and developed a website for a construction and real estate company using WordPress, with a content management system integrated to make it easy to update pages and manage the site's content.",
           "tags": [
             "WordPress",
-            "Full-Stack"
+            "CMS",
+            "Responsive Design"
           ]
         },
         "pixelForge": {
           "name": "PixelForge",
           "href": "https://pixelforge-eta-gray.vercel.app/",
-          "description": "An open-source image editor that runs directly in the browser, built with Next.js. It focuses on efficient client-side image processing using the HTML Canvas API, with ongoing improvements to editing capabilities and user experience.",
+          "description": "Developed an open-source, browser-based image editor using Next.js and the HTML Canvas API, with image processing performed on the client side and interactive editing tools that require no uploading of images to an external server.",
           "tags": [
             "Next.js",
-            "Canvas API",
+            "HTML Canvas API",
             "Open Source"
-          ]
-        },
-        "imaginov": {
-          "name": "Imaginov",
-          "description": "An AI-powered SaaS platform being independently designed and developed with Next.js and NestJS. It focuses on integrating AI technologies, building a scalable software architecture, and developing modern productivity tools for developers. The project is private and remains under development.",
-          "tags": [
-            "Next.js",
-            "NestJS",
-            "AI Integration"
           ]
         }
       }
@@ -233,18 +225,18 @@
     "Achievements": {
       "title": "Achievements",
       "items": {
-        "item1": "Contributed to the development and launch of web applications in the education, energy management, and payment systems sectors.",
-        "item2": "Developed full-stack web applications using Next.js, NestJS, React, and Laravel.",
-        "item3": "Delivered digital projects and collaborated with clients and companies in Saudi Arabia and Türkiye.",
-        "item4": "Participated in various stages of software development, from requirements analysis and solution design to development, testing, and deployment.",
-        "item5": "Explored and applied AI technologies and integrated large language models (LLMs) into web applications."
+        "item1": "Gained hands-on experience developing software solutions for diverse sectors, including education, energy management and online payment systems.",
+        "item2": "Contributed to developing and rebuilding existing systems and applications, improving their technical architecture to meet business requirements.",
+        "item3": "Worked on technical projects and collaborations in both Saudi and Turkish work environments, handling diverse business requirements and needs.",
+        "item4": "Gained experience with multiple technologies and frameworks, including JavaScript, TypeScript, React, Next.js, Node.js, NestJS and Laravel.",
+        "item5": "Expanded expertise in applying AI tools and large language models (LLMs) within development workflows and application building."
       }
     },
     "Contact": {
-      "label": "Get in Touch",
-      "title": "Let's Build Something",
-      "highlight": "Great Together",
-      "description": "Open to software engineering opportunities and freelance collaboration on digital projects. If you're looking for a software engineer to join your team or want to bring your project to life, I'd be happy to hear from you.",
+      "label": "Contact",
+      "title": "Let's build something",
+      "highlight": "great together",
+      "description": "Open to software engineering job opportunities and freelance collaboration on digital projects. If you are looking for a software engineer to join your team or want to develop your project, I'd be happy to hear from you.",
       "emailLabel": "Send an email to {email}",
       "githubLabel": "Visit Halim Shabalout's GitHub profile",
       "linkedinLabel": "Visit Halim Shabalout's LinkedIn profile",
@@ -277,11 +269,11 @@
     "Hero": {
       "name": "عبدالحليم شبلوط",
       "title": "مهندس برمجيات",
-      "subtitle": "Full-Stack Developer",
+      "subtitle": "تطوير التطبيقات المتكاملة | التحول الرقمي وحلول الأعمال | الذكاء الاصطناعي",
       "status": "متاح للفرص المهنية",
       "yearsOfExperience": "٤+ سنوات",
       "location": "جدة، المملكة العربية السعودية",
-      "heroBio": "مهندس برمجيات أعمل على تصميم وتطوير تطبيقات الويب والأنظمة المتكاملة، وتحويل احتياجات الأعمال إلى حلول برمجية عملية وقابلة للتوسع. أهتم ببناء منتجات موثوقة تجمع بين جودة الهندسة وسهولة الاستخدام، مع توظيف تقنيات الذكاء الاصطناعي لتطوير حلول أكثر كفاءة وفاعلية.",
+      "heroBio": "مهندس برمجيات بخبرة تزيد عن ٤ سنوات في بناء تطبيقات الويب المتكاملة والمنتجات الرقمية وحلول الأعمال. أساعد الشركات على تحويل احتياجاتها وتحدياتها التشغيلية إلى حلول رقمية عملية، بدءاً من تطوير التطبيقات والأنظمة المخصصة، وصولاً إلى أتمتة سير العمل ودعم التحول الرقمي. أركز على فهم المشكلة وتحديد الحل التقني المناسب وتقديم منتجات موثوقة وقابلة للتوسع تحقق قيمة حقيقية للأعمال، مع استكشاف إمكانات توظيف الذكاء الاصطناعي في تطوير حلول أكثر ذكاءً.",
       "letsTalk": "لنتحدث",
       "downloadCV": "تحميل السيرة الذاتية",
       "downloadLabel": "تحميل السيرة الذاتية لعبدالحليم شبلوط",
@@ -292,8 +284,8 @@
     },
     "About": {
       "title": "نبذة عني",
-      "summary": "مهندس برمجيات متخصص في تطوير تطبيقات الويب المتكاملة (Full-Stack)، بخبرة تزيد عن 4 سنوات في بناء وتطوير حلول ويب باستخدام TypeScript وNext.js وReact وNode.js وNestJS. أمتلك خبرة في تطوير واجهات RESTful APIs، وتصميم الأنظمة الخلفية، وبناء تطبيقات حديثة قابلة للتوسع والصيانة. أهتم بدمج تقنيات الذكاء الاصطناعي في تطبيقات الويب وتطوير حلول عملية تلبي احتياجات الأعمال.",
-      "description": "أؤمن بأن البرمجيات الجيدة لا تقتصر على كتابة شيفرات تعمل فحسب، بل تتطلب بناء حلول موثوقة وقابلة للصيانة وتقدم قيمة حقيقية للمستخدمين والأعمال. أستمتع بالعمل على مختلف جوانب تطوير البرمجيات، من تصميم الأنظمة الخلفية وهندسة واجهات API إلى بناء واجهات مستخدم حديثة، وأسعى باستمرار إلى تطوير مهاراتي واستكشاف التقنيات الحديثة، خصوصاً في مجال الذكاء الاصطناعي.",
+      "summary": "مهندس برمجيات بخبرة تزيد عن ٤ سنوات في تطوير التطبيقات المتكاملة والمنتجات الرقمية وحلول الأعمال. أعمل باستخدام TypeScript وJavaScript وReact وNext.js وNode.js وNestJS على بناء تطبيقات الويب والأنظمة الخلفية والحلول البرمجية التي تساعد الشركات على تطوير عملياتها وتحسين كفاءتها. أهتم بالجمع بين الخبرة الهندسية وفهم احتياجات الأعمال، واستكشاف الإمكانات العملية للذكاء الاصطناعي في تطوير المنتجات والحلول الرقمية.",
+      "description": "أؤمن بأن دور مهندس البرمجيات يتجاوز كتابة الشيفرات البرمجية؛ فهو يبدأ بفهم المشكلة واحتياجات العمل، ثم تحديد الحل المناسب وتحويله إلى منتج رقمي موثوق وقابل للتوسع. أستمتع بالعمل على مختلف مراحل تطوير البرمجيات، من تحليل المتطلبات وتصميم الأنظمة الخلفية وقواعد البيانات إلى بناء واجهات المستخدم وتكامل الخدمات. كما أهتم بالتحول الرقمي وأتمتة العمليات وتوظيف التقنيات الحديثة، بما فيها الذكاء الاصطناعي، لإنشاء حلول تحقق قيمة حقيقية للأعمال والمستخدمين. وأسعى باستمرار إلى تطوير مهاراتي التقنية وتوسيع خبرتي في مجالات هندسة البرمجيات والحلول الرقمية.",
       "education": {
         "title": "التعليم",
         "school": "جامعة فرات — إلازيغ، تركيا",
@@ -354,9 +346,9 @@
           "dates": "سبتمبر 2024 – حتى الآن",
           "projects": [],
           "points": [
-            "تصميم وتطوير تطبيقات ويب متكاملة، بدءاً من تحليل المتطلبات وتصميم البنية التقنية وصولاً إلى التطوير والاختبار والنشر.",
-            "استخدام أدوات الذكاء الاصطناعي ونماذج اللغة الكبيرة (LLMs) وهندسة الأوامر لتحسين سير العمل البرمجي، وتسريع تطوير الميزات، والمساعدة في تحليل الأخطاء والبحث التقني.",
-            "تطوير Imaginov، وهو مشروع SaaS شخصي مدعوم بالذكاء الاصطناعي، باستخدام NestJS لتطوير الواجهة الخلفية وNext.js لبناء الواجهة الأمامية."
+            "تصميم وتطوير تطبيقات ويب متكاملة، والعمل على بناء واجهات المستخدم وتطوير الخدمات الخلفية (Backend) وواجهات برمجة التطبيقات (APIs)، وصولاً إلى حلول قابلة للتوسع والصيانة.",
+            "استخدام أدوات الذكاء الاصطناعي ونماذج اللغة الكبيرة (LLMs) وهندسة الأوامر (Prompt Engineering) لتعزيز الإنتاجية البرمجية، وتسريع تنفيذ المهام، وتحسين عمليات التحليل وحل المشكلات التقنية.",
+            "العمل على مشاريع برمجية مستقلة وتطبيق أفكار تقنية من مراحلها الأولية إلى منتجات عملية، مع التركيز على التعلم المستمر وتطوير المهارات ومواكبة التقنيات الحديثة."
           ]
         },
         "aarti": {
@@ -368,15 +360,15 @@
           "projects": [
             {
               "name": "Intel 50001",
-              "description": "نظام برمجي لإدارة الطاقة وفق معيار ISO 50001، يتيح للمؤسسات مراقبة استهلاك الطاقة وتحليل البيانات وتحديد فرص تحسين الكفاءة وتقليل التكاليف.",
+              "description": "نظام لإدارة الطاقة وفق معيار ISO 50001، يتيح للمؤسسات مراقبة استهلاك الطاقة وتحليل البيانات وتحديد فرص تحسين الكفاءة وخفض التكاليف.",
               "url": null,
               "type": "private"
             }
           ],
           "points": [
-            "تطوير نظام لإدارة الطاقة لصالح شركة Esan التابعة لمجموعة Eczacibasi، من خلال بناء واجهات RESTful API باستخدام Laravel ولوحات تحكم تفاعلية باستخدام React.js وRedux.",
-            "تهيئة بيئة التطوير باستخدام Docker، مما ساهم في تقليل المشكلات المرتبطة بإعداد البيئات وتسريع انضمام المطورين الجدد إلى المشروع.",
-            "تصميم وتنفيذ ميزات جديدة حسّنت أداء أنظمة المراقبة وموثوقية بيانات الطاقة الصناعية."
+            "تطوير نظام لإدارة الطاقة لصالح شركة Esan التابعة لمجموعة Eczacıbaşı، من خلال بناء واجهات RESTful API باستخدام Laravel ولوحات تحكم تفاعلية باستخدام React.js وRedux.",
+            "تهيئة بيئة التطوير باستخدام Docker، مما ساهم في تقليل مشكلات إعداد البيئات وتسريع عملية انضمام المطورين الجدد إلى المشروع.",
+            "تصميم وتنفيذ ميزات جديدة ساهمت في تحسين أداء أنظمة المراقبة وموثوقية بيانات الطاقة الصناعية."
           ]
         },
         "paracim": {
@@ -388,15 +380,15 @@
           "projects": [
             {
               "name": "Tahsilate",
-              "description": "منصة لتحصيل المدفوعات الإلكترونية وتقديم حلول الدفع عبر الإنترنت، بما في ذلك Virtual POS.",
+              "description": "منصة لتحصيل المدفوعات الإلكترونية وتقديم حلول الدفع عبر الإنترنت، بما في ذلك خدمة نقاط البيع الافتراضية (Virtual POS).",
               "url": "https://tahsilate.com/",
               "type": "product"
             }
           ],
           "points": [
-            "تولّي مسؤولية قيادة الجانب البرمجي للمشروع، والمساهمة في إعادة بناء منصة Virtual POS من الصفر باستخدام Laravel وVue.js، وصولاً إلى إطلاق النسخة الجديدة.",
-            "تنظيم وتوزيع المهام البرمجية بين أعضاء الفريق ومتابعة تنفيذها، مع التنسيق بشأن المتطلبات الفنية ومراحل تطوير المشروع.",
-            "المشاركة في تطوير واجهات API وربطها بخدمات الدفع، والمساهمة في اختبار النظام ومعالجة المشكلات لضمان استقراره."
+            "قيادة الجانب البرمجي للمشروع والمساهمة في إعادة بناء منصة Virtual POS من الصفر باستخدام Laravel وVue.js، وصولاً إلى إطلاق النسخة الجديدة.",
+            "تنظيم وتوزيع المهام البرمجية بين أعضاء الفريق ومتابعة تنفيذها، إلى جانب التنسيق بشأن المتطلبات الفنية ومراحل تطوير المشروع.",
+            "المساهمة في تطوير واجهات API وربطها بخدمات الدفع، واختبار النظام ومعالجة المشكلات لضمان استقراره."
           ]
         },
         "logicalDefense": {
@@ -409,7 +401,7 @@
           "points": [
             "تصميم وتطوير منصة تعليمية إلكترونية متكاملة لإدارة الدروس والاختبارات والواجبات، باستخدام Laravel 8 للواجهة الخلفية وAngular 14 للواجهة الأمامية.",
             "تصميم وتوثيق RESTful APIs لدعم تقديم المحتوى بشكل فوري ومتابعة تقدم المستخدمين.",
-            "تنفيذ مشاريع مواقع للعملاء باستخدام WordPress، مع تطوير قوالب مخصصة ودمج الإضافات اللازمة."
+            "تنفيذ مواقع إلكترونية للعملاء باستخدام WordPress، مع تطوير قوالب مخصصة ودمج الإضافات اللازمة."
           ]
         }
       }
@@ -426,7 +418,7 @@
         "jeddahMarble": {
           "name": "رخام جدة",
           "href": "https://jeddahmarble.com/",
-          "description": "منصة رقمية متكاملة لشركة متخصصة في توريد الرخام، تم تطويرها باستخدام Next.js وNestJS وPostgreSQL وPrisma. تتضمن نظاماً مخصصاً لإدارة المحتوى والمنتجات، وواجهات متجاوبة، وتكاملاً مع خدمات التواصل لتسهيل استقبال استفسارات العملاء.",
+          "description": "تطوير منصة رقمية لشركة متخصصة في توريد الرخام، باستخدام Next.js وNestJS وPostgreSQL وPrisma. تشمل المنصة واجهة لعرض المنتجات والخدمات، ونظاماً مخصصاً لإدارة المحتوى والمنتجات، إلى جانب تكاملات التواصل لتسهيل استقبال استفسارات العملاء.",
           "tags": [
             "Next.js",
             "NestJS",
@@ -437,7 +429,7 @@
         "etimadPoint": {
           "name": "نقطة اعتماد",
           "href": "https://etimadpoint.cloud/ar",
-          "description": "منصة أعمال متكاملة تم تصميمها وتطويرها باستخدام Next.js وNestJS وMySQL، مع واجهات مستخدم متجاوبة وواجهات برمجية RESTful وبنية خلفية قابلة للتوسع لدعم المحتوى الرقمي وسير العمليات التجارية.",
+          "description": "تصميم وتطوير منصة أعمال باستخدام Next.js وNestJS وMySQL، مع بناء واجهات مستخدم متجاوبة وواجهات برمجية RESTful، وتطوير بنية خلفية تدعم إدارة المحتوى والعمليات التجارية باللغتين العربية والإنجليزية.",
           "tags": [
             "Next.js",
             "NestJS",
@@ -447,9 +439,9 @@
           ]
         },
         "makkahOrthodontist": {
-          "name": "تقويم أسنان مكة",
+          "name": "د. أيمن زين – أخصائي تقويم الأسنان",
           "href": "https://makkahorthodontist.com/ar",
-          "description": "موقع إلكتروني لمركز متخصص في تقويم الأسنان، تم تطويره باستخدام Next.js مع دعم العربية والإنجليزية. يشمل صفحات تعريفية بالخدمات والأطباء، وعرض المحتوى المرئي، وتحسين محركات البحث (SEO) والأداء لتسهيل وصول المرضى إلى المعلومات والخدمات.",
+          "description": "تطوير موقع إلكتروني تعريفي للدكتور أيمن زين، أخصائي تقويم الأسنان، باستخدام Next.js مع دعم اللغتين العربية والإنجليزية. يعرض الموقع نبذة عن الدكتور وخبراته، وخدمات وخيارات علاج تقويم الأسنان، إلى جانب قسم للأسئلة الشائعة والمدونة ونظام للتواصل وحجز الاستشارات.",
           "tags": [
             "Next.js",
             "تصميم متجاوب",
@@ -460,29 +452,21 @@
         "bonianAlfakhamah": {
           "name": "بنيان الفخامة",
           "href": "https://bonianalfakhamah.com/",
-          "description": "موقع إلكتروني متكامل لشركة تعمل في قطاع الإنشاءات والعقارات، شمل تصميم الموقع وتطويره ودمج نظام إدارة المحتوى.",
+          "description": "تصميم وتطوير موقع إلكتروني لشركة تعمل في قطاع الإنشاءات والعقارات باستخدام WordPress، مع دمج نظام إدارة المحتوى لتسهيل تحديث صفحات الموقع وإدارة محتواه.",
           "tags": [
             "WordPress",
-            "Full-Stack"
+            "CMS",
+            "تصميم متجاوب"
           ]
         },
         "pixelForge": {
           "name": "PixelForge",
           "href": "https://pixelforge-eta-gray.vercel.app/",
-          "description": "محرر صور مفتوح المصدر يعمل مباشرة عبر المتصفح، تم تطويره باستخدام Next.js. يركز على معالجة الصور بكفاءة عالية من جهة العميل باستخدام HTML Canvas API، مع استمرار تطوير إمكانيات التحرير وتحسين تجربة المستخدم.",
+          "description": "تطوير محرر صور مفتوح المصدر يعمل مباشرة عبر المتصفح باستخدام Next.js وHTML Canvas API، مع تنفيذ عمليات معالجة الصور على جانب العميل، وتوفير أدوات تحرير تفاعلية دون الحاجة إلى رفع الصور إلى خادم خارجي.",
           "tags": [
             "Next.js",
-            "Canvas API",
-            "مفتوح المصدر"
-          ]
-        },
-        "imaginov": {
-          "name": "Imaginov",
-          "description": "منصة SaaS تعتمد على الذكاء الاصطناعي، يجري تصميمها وتطويرها بشكل مستقل باستخدام Next.js وNestJS. تركز على دمج تقنيات الذكاء الاصطناعي والبنية البرمجية القابلة للتوسع وتطوير أدوات عمل حديثة للمطورين. المشروع خاص ولا يزال قيد التطوير.",
-          "tags": [
-            "Next.js",
-            "NestJS",
-            "تكامل الذكاء الاصطناعي"
+            "HTML Canvas API",
+            "Open Source"
           ]
         }
       }
@@ -490,11 +474,11 @@
     "Achievements": {
       "title": "الإنجازات",
       "items": {
-        "item1": "المساهمة في تطوير وإطلاق تطبيقات ويب في مجالات التعليم وإدارة الطاقة وأنظمة الدفع.",
-        "item2": "تطوير تطبيقات ويب متكاملة تشمل الواجهات الأمامية والخلفية باستخدام Next.js وNestJS وReact وLaravel.",
-        "item3": "تنفيذ مشاريع رقمية والتعاون مع عملاء وشركات في المملكة العربية السعودية وتركيا.",
-        "item4": "المشاركة في مختلف مراحل تطوير البرمجيات، من تحليل المتطلبات وتصميم الحلول إلى التطوير والاختبار والنشر.",
-        "item5": "استكشاف وتطبيق تقنيات الذكاء الاصطناعي ودمج نماذج اللغة الكبيرة (LLMs) في تطبيقات الويب."
+        "item1": "اكتساب خبرة عملية في تطوير حلول برمجية لقطاعات متنوعة، تشمل التعليم وإدارة الطاقة وأنظمة الدفع الإلكتروني.",
+        "item2": "المساهمة في تطوير وإعادة بناء أنظمة وتطبيقات قائمة، وتحسين بنيتها التقنية بما يتناسب مع متطلبات العمل.",
+        "item3": "العمل على مشاريع وتعاونات تقنية في بيئتي العمل السعودية والتركية، والتعامل مع متطلبات واحتياجات أعمال متنوعة.",
+        "item4": "اكتساب خبرة في تقنيات وأطر عمل متعددة، تشمل JavaScript وTypeScript وReact وNext.js وNode.js وNestJS وLaravel.",
+        "item5": "توسيع الخبرة في توظيف أدوات الذكاء الاصطناعي ونماذج اللغة الكبيرة (LLMs) ضمن سير العمل البرمجي وتطوير التطبيقات."
       }
     },
     "Contact": {
@@ -515,10 +499,10 @@
   },
   "tr": {
     "SEO": {
-      "title": "Halim Shabalout | Full-Stack Yazılım Mühendisi",
-      "description": "Cidde, Suudi Arabistan'da yaşayan Halim Shabalout; TypeScript, Next.js, React, NestJS, Node.js ve yapay zekâ destekli web uygulamaları konusunda uzmanlaşmış bir yazılım mühendisidir.",
+      "title": "Halim Shabalout | Yazılım Mühendisi ve Full-Stack Geliştirici",
+      "description": "Halim Shabalout, Cidde'de yaşayan; TypeScript, Next.js, React ve NestJS ile web uygulaması geliştirme, entegre sistemler ve yapay zekâ çözümleri alanlarında uzmanlaşmış bir yazılım mühendisidir.",
       "ogTitle": "Halim Shabalout | Yazılım Mühendisi",
-      "ogDescription": "Halim Shabalout'un modern web uygulamaları, ölçeklenebilir sistemler ve yapay zekâ çözümleri üzerine çalışmalarını keşfedin."
+      "ogDescription": "Halim Shabalout'un yazılım mühendisliği, web uygulaması geliştirme, entegre sistemler ve yapay zekâ çözümleri alanlarındaki çalışmalarını ve deneyimini keşfedin."
     },
     "Navbar": {
       "about": "Hakkımda",
@@ -528,29 +512,29 @@
       "achievements": "Başarılar",
       "contact": "İletişim",
       "resume": "Özgeçmiş",
-      "toggleMenu": "Menüyü aç",
+      "toggleMenu": "Menüyü aç/kapat",
       "brandName": "Halim Shabalout"
     },
     "Hero": {
       "name": "Halim Shabalout",
       "title": "Yazılım Mühendisi",
-      "subtitle": "Full-Stack Developer",
-      "status": "İş fırsatlarına açık",
-      "yearsOfExperience": "4+ Yıl",
+      "subtitle": "Full-Stack Geliştirme | Dijital Dönüşüm ve İş Çözümleri | Yapay Zekâ",
+      "status": "Profesyonel fırsatlara açık",
+      "yearsOfExperience": "4+ yıl",
       "location": "Cidde, Suudi Arabistan",
-      "heroBio": "Web uygulamaları ve entegre sistemler tasarlayıp geliştiren, iş ihtiyaçlarını pratik ve ölçeklenebilir yazılım çözümlerine dönüştüren bir yazılım mühendisiyim. Mühendislik kalitesini kullanım kolaylığıyla birleştiren güvenilir ürünler geliştirmeye önem veriyor, daha verimli ve etkili çözümler üretmek için yapay zekâ teknolojilerinden yararlanıyorum.",
-      "letsTalk": "İletişime Geçelim",
+      "heroBio": "Entegre web uygulamaları, dijital ürünler ve iş çözümleri geliştirme konusunda 4 yılı aşkın deneyime sahip bir yazılım mühendisiyim. Şirketlerin operasyonel ihtiyaçlarını ve zorluklarını pratik dijital çözümlere dönüştürmelerine yardımcı oluyorum; özel uygulama ve sistem geliştirmeden iş akışı otomasyonuna ve dijital dönüşümün desteklenmesine kadar. Sorunu anlamaya, doğru teknik çözümü belirlemeye ve gerçek iş değeri yaratan güvenilir, ölçeklenebilir ürünler sunmaya odaklanıyorum; bunu yaparken daha akıllı çözümler geliştirmek için yapay zekânın olanaklarını da keşfediyorum.",
+      "letsTalk": "Konuşalım",
       "downloadCV": "Özgeçmişi İndir",
       "downloadLabel": "Halim Shabalout'un özgeçmişini indir",
       "githubLabel": "GitHub profilimi ziyaret et",
       "linkedinLabel": "LinkedIn profilimi ziyaret et",
-      "emailLabel": "E-posta yoluyla iletişime geç",
+      "emailLabel": "Bana e-posta gönder",
       "scrollLabel": "Hakkımda bölümüne git"
     },
     "About": {
       "title": "Hakkımda",
-      "summary": "TypeScript, Next.js, React, Node.js ve NestJS kullanarak web çözümleri geliştirme konusunda 4 yılı aşkın deneyime sahip bir Full-Stack Yazılım Mühendisiyim. RESTful API geliştirme, backend sistemlerinin tasarımı ve ölçeklenebilir, sürdürülebilir modern uygulamaların oluşturulması konularında deneyim sahibiyim. Yapay zekâ teknolojilerini web uygulamalarına entegre etmeye ve iş ihtiyaçlarına yönelik pratik çözümler geliştirmeye odaklanıyorum.",
-      "description": "İyi yazılımın yalnızca çalışan kod yazmaktan ibaret olmadığına; güvenilir, sürdürülebilir ve kullanıcılara ve işletmelere gerçek değer sağlayan çözümler geliştirmeyi gerektirdiğine inanıyorum. Backend sistemlerinin tasarımından API mimarisine ve modern kullanıcı arayüzlerinin geliştirilmesine kadar yazılım geliştirmenin farklı alanlarında çalışmaktan keyif alıyorum. Becerilerimi sürekli geliştirmeyi ve özellikle yapay zekâ alanındaki yeni teknolojileri keşfetmeyi hedefliyorum.",
+      "summary": "Full-stack geliştirme, dijital ürünler ve iş çözümleri alanlarında 4 yılı aşkın deneyime sahip bir yazılım mühendisiyim. TypeScript, JavaScript, React, Next.js, Node.js ve NestJS kullanarak şirketlerin operasyonlarını ve verimliliğini geliştirmelerine yardımcı olan web uygulamaları, arka uç sistemleri ve yazılım çözümleri geliştiriyorum. Mühendislik uzmanlığını iş ihtiyaçlarını anlama becerisiyle birleştirmeyi ve yapay zekânın ürün geliştirme ile dijital çözümlerdeki pratik potansiyelini keşfetmeyi önemsiyorum.",
+      "description": "Bir yazılım mühendisinin rolünün kod yazmanın ötesine geçtiğine inanıyorum: Süreç, sorunu ve işin ihtiyaçlarını anlamakla başlar, ardından doğru çözümü belirlemek ve onu güvenilir, ölçeklenebilir bir dijital ürüne dönüştürmekle devam eder. Gereksinim analizinden arka uç ve veritabanı tasarımına, kullanıcı arayüzü geliştirmeden servis entegrasyonuna kadar yazılım geliştirmenin farklı aşamalarında çalışmaktan keyif alıyorum. Ayrıca dijital dönüşüm, süreç otomasyonu ve yapay zekâ dahil modern teknolojilerin, işletmelere ve kullanıcılara gerçek değer sunan çözümler oluşturmak için kullanılması konularına da ilgi duyuyorum. Teknik becerilerimi sürekli geliştirmeye ve yazılım mühendisliği ile dijital çözümler alanlarındaki uzmanlığımı genişletmeye çalışıyorum.",
       "education": {
         "title": "Eğitim",
         "school": "Fırat Üniversitesi — Elazığ, Türkiye",
@@ -586,11 +570,11 @@
     "TechStack": {
       "title": "Teknolojiler ve Araçlar",
       "categories": {
-        "Frontend": "Frontend Geliştirme",
-        "Backend": "Backend Geliştirme",
+        "Frontend": "Ön Uç Geliştirme",
+        "Backend": "Arka Uç Geliştirme",
         "Database & ORM": "Veritabanları ve ORM Araçları",
-        "DevOps & Cloud": "DevOps ve Bulut Hizmetleri",
-        "Practices": "Yazılım Geliştirme Pratikleri ve Standartları",
+        "DevOps & Cloud": "Altyapı ve Bulut Hizmetleri",
+        "Practices": "Mühendislik Pratikleri ve Standartları",
         "Other": "Diğer Teknolojiler ve Araçlar"
       }
     },
@@ -598,42 +582,42 @@
       "title": "Profesyonel Deneyim",
       "projectsTitle": "İlgili Projeler",
       "projectTypes": {
-        "product": "Ticari Ürün",
-        "personal": "Kişisel Proje",
-        "private": "Özel Proje"
+        "product": "Ticari ürün",
+        "personal": "Kişisel proje",
+        "private": "Özel proje"
       },
       "jobs": {
         "freelance": {
-          "role": "Freelance Yazılım Geliştiricisi ve Özel Projeler",
-          "company": "Freelance",
+          "role": "Serbest Yazılım Geliştirici ve Bağımsız Projeler",
+          "company": "Serbest çalışan",
           "website": null,
           "location": "Cidde, Suudi Arabistan",
           "dates": "Eylül 2024 – Günümüz",
           "projects": [],
           "points": [
-            "Gereksinim analizinden teknik mimari tasarımına, geliştirme, test ve dağıtım süreçlerine kadar uçtan uca web uygulamaları tasarlamak ve geliştirmek.",
-            "Yazılım geliştirme iş akışlarını iyileştirmek, özellik geliştirme süreçlerini hızlandırmak, hata analizine ve teknik araştırmalara yardımcı olmak amacıyla yapay zekâ araçlarından, Büyük Dil Modellerinden (LLM) ve prompt mühendisliği tekniklerinden yararlanmak.",
-            "Backend geliştirme için NestJS, frontend geliştirme için Next.js kullanarak yapay zekâ destekli kişisel bir SaaS projesi olan Imaginov'u geliştirmek."
+            "Kullanıcı arayüzlerinden arka uç servislerine ve API'lere kadar entegre web uygulamaları tasarlıyor ve geliştiriyor; ölçeklenebilir ve sürdürülebilir çözümler sunuyorum.",
+            "Yazılım geliştirme verimliliğini artırmak, görevlerin teslimini hızlandırmak ve analiz ile teknik problem çözme süreçlerini iyileştirmek için yapay zekâ araçlarını, büyük dil modellerini (LLM) ve prompt mühendisliğini kullanıyorum.",
+            "Bağımsız yazılım projeleri üzerinde çalışıyor ve teknik fikirleri ilk aşamalarından pratik ürünlere dönüştürüyorum; sürekli öğrenmeye, beceri geliştirmeye ve modern teknolojileri takip etmeye odaklanıyorum."
           ]
         },
         "aarti": {
           "role": "Yazılım Mühendisi",
-          "company": "Aarti Muhendislik",
+          "company": "Aarti Mühendislik",
           "website": "https://aartimuhendislik.com/index-en.html",
           "location": "Mersin, Türkiye",
           "dates": "Ekim 2023 – Eylül 2024",
           "projects": [
             {
               "name": "Intel 50001",
-              "description": "ISO 50001 standardına uygun bir enerji yönetim yazılımı. Kurumların enerji tüketimini izlemesine, verileri analiz etmesine, verimlilik iyileştirme fırsatlarını belirlemesine ve maliyetleri azaltmasına olanak tanır.",
+              "description": "ISO 50001 standardına dayalı bir enerji yönetim sistemi; kurumların enerji tüketimini izlemesine, verileri analiz etmesine ve verimliliği artırma ile maliyetleri düşürme fırsatlarını belirlemesine olanak tanır.",
               "url": null,
               "type": "private"
             }
           ],
           "points": [
-            "Eczacıbaşı Topluluğu bünyesindeki Esan şirketi için Laravel kullanarak RESTful API'ler ve React.js ile Redux kullanarak etkileşimli kontrol panelleri geliştirerek bir enerji yönetim sistemi oluşturmak.",
-            "Docker kullanarak geliştirme ortamını yapılandırmak; ortam kurulumundan kaynaklanan sorunları azaltmaya ve yeni geliştiricilerin projeye daha hızlı adapte olmasına katkı sağlamak.",
-            "Endüstriyel enerji izleme sistemlerinin performansını ve enerji verilerinin güvenilirliğini artıran yeni özellikler tasarlamak ve uygulamak."
+            "Eczacıbaşı Grubu'na bağlı Esan için bir enerji yönetim sistemi geliştirdim; Laravel ile RESTful API'ler, React.js ve Redux ile etkileşimli kontrol panelleri oluşturdum.",
+            "Geliştirme ortamını Docker ile kurarak ortam kurulumu sorunlarını azalttım ve yeni geliştiricilerin projeye uyum sürecini hızlandırdım.",
+            "İzleme sistemlerinin performansını ve endüstriyel enerji verilerinin güvenilirliğini artıran yeni özellikler tasarladım ve hayata geçirdim."
           ]
         },
         "paracim": {
@@ -645,28 +629,28 @@
           "projects": [
             {
               "name": "Tahsilate",
-              "description": "Virtual POS dâhil olmak üzere elektronik ödeme tahsilatı ve çevrimiçi ödeme çözümleri sunan bir platform.",
+              "description": "İnternet üzerinden ödeme çözümleri sunan ve Sanal POS hizmetini de kapsayan bir çevrim içi ödeme tahsilat platformu.",
               "url": "https://tahsilate.com/",
               "type": "product"
             }
           ],
           "points": [
-            "Projenin yazılım geliştirme süreçlerine liderlik etmek ve Laravel ile Vue.js kullanarak Virtual POS platformunun sıfırdan yeniden geliştirilmesine katkıda bulunarak yeni sürümün yayına alınmasını sağlamak.",
-            "Ekip üyeleri arasında yazılım görevlerini organize etmek ve dağıtmak, uygulama süreçlerini takip etmek ve teknik gereksinimler ile geliştirme aşaları konusunda koordinasyon sağlamak.",
-            "API geliştirme ve ödeme hizmetleriyle entegrasyon süreçlerine katılmak; sistemin kararlılığını sağlamak amacıyla test ve hata giderme çalışmalarını yürütmek."
+            "Projenin yazılım tarafına liderlik ettim ve Sanal POS platformunun Laravel ve Vue.js ile sıfırdan yeniden oluşturulmasına, yeni sürümün yayınlanmasına kadar katkıda bulundum.",
+            "Yazılım görevlerini ekip üyeleri arasında organize edip dağıttım ve uygulanmalarını takip ettim; ayrıca teknik gereksinimleri ve proje aşamalarını koordine ettim.",
+            "API'lerin geliştirilmesine ve ödeme hizmetleriyle entegrasyonuna katkıda bulundum; sistemin kararlılığını sağlamak için test ettim ve sorunları giderdim."
           ]
         },
         "logicalDefense": {
-          "role": "Full-Stack Developer",
+          "role": "Full-Stack Geliştirici",
           "company": "Logical Defense",
           "website": "https://www.logdef.com/",
           "location": "Elazığ, Türkiye",
           "dates": "Nisan 2022 – Nisan 2023",
           "projects": [],
           "points": [
-            "Derslerin, sınavların ve ödevlerin yönetilmesini sağlayan kapsamlı bir çevrimiçi eğitim platformunu backend tarafında Laravel 8, frontend tarafında Angular 14 kullanarak tasarlamak ve geliştirmek.",
-            "İçeriğin gerçek zamanlı sunulmasını ve kullanıcı ilerlemesinin takip edilmesini destekleyen RESTful API'ler tasarlamak ve dokümante etmek.",
-            "WordPress kullanarak müşteriler için web sitesi projeleri geliştirmek, özel temalar oluşturmak ve gerekli eklentileri entegre etmek."
+            "Arka uçta Laravel 8, ön uçta Angular 14 kullanarak dersleri, sınavları ve ödevleri yöneten entegre bir e-öğrenme platformu tasarladım ve geliştirdim.",
+            "İçeriğin anlık olarak sunulmasını ve kullanıcı ilerlemesinin takip edilmesini destekleyen RESTful API'ler tasarladım ve belgeledim.",
+            "Özel temalar geliştirip gerekli eklentileri entegre ederek WordPress ile müşteri web siteleri oluşturdum."
           ]
         }
       }
@@ -676,14 +660,14 @@
       "viewProject": "{name} projesini görüntüle",
       "statuses": {
         "live": "Yayında",
-        "activeDevelopment": "Geliştirme Aşamasında",
+        "activeDevelopment": "Geliştirme aşamasında",
         "private": "Özel"
       },
       "items": {
         "jeddahMarble": {
-          "name": "Jeddah Marble",
+          "name": "Cidde Mermer",
           "href": "https://jeddahmarble.com/",
-          "description": "Mermer tedarikinde uzmanlaşmış bir şirket için Next.js, NestJS, PostgreSQL ve Prisma kullanılarak geliştirilen kapsamlı bir dijital platform. Özel bir içerik ve ürün yönetim sistemi, duyarlı arayüzler ve müşteri taleplerinin kolayca alınmasını sağlayan iletişim entegrasyonları içerir.",
+          "description": "Mermer tedariki alanında faaliyet gösteren bir şirket için Next.js, NestJS, PostgreSQL ve Prisma kullanarak dijital bir platform geliştirdim. Platform; ürün ve hizmetleri sergileyen bir ön yüz, içerik ve ürünleri yönetmek için özel bir sistem ve müşteri taleplerinin alınmasını kolaylaştıran iletişim entegrasyonları içerir.",
           "tags": [
             "Next.js",
             "NestJS",
@@ -694,7 +678,7 @@
         "etimadPoint": {
           "name": "Etimad Point",
           "href": "https://etimadpoint.cloud/ar",
-          "description": "Next.js, NestJS ve MySQL kullanılarak tasarlanıp geliştirilen kapsamlı bir iş platformu. Dijital içerik ve ticari iş süreçlerini desteklemek amacıyla duyarlı kullanıcı arayüzleri, RESTful API'ler ve ölçeklenebilir bir backend mimarisi sunar.",
+          "description": "Next.js, NestJS ve MySQL ile bir iş platformu tasarladım ve geliştirdim; duyarlı kullanıcı arayüzleri ile RESTful API'ler oluşturdum ve Arapça ile İngilizce dillerinde içerik yönetimini ve ticari operasyonları destekleyen bir arka uç geliştirdim.",
           "tags": [
             "Next.js",
             "NestJS",
@@ -704,42 +688,34 @@
           ]
         },
         "makkahOrthodontist": {
-          "name": "Makkah Orthodontist",
+          "name": "Dr. Ayman Zain – Ortodonti Uzmanı",
           "href": "https://makkahorthodontist.com/ar",
-          "description": "Ortodonti alanında uzmanlaşmış bir merkez için Next.js kullanılarak geliştirilen, Arapça ve İngilizce dil desteğine sahip bir web sitesi. Hizmet ve doktor tanıtım sayfaları, görsel içerik sunumu, arama motoru optimizasyonu (SEO) ve performans iyileştirmeleri sayesinde hastaların bilgi ve hizmetlere kolayca ulaşmasını sağlar.",
+          "description": "Ortodonti uzmanı Dr. Ayman Zain için Next.js ile Arapça ve İngilizce dil desteğine sahip bir tanıtım web sitesi geliştirdim. Site, doktorun özgeçmişini ve deneyimini, ortodonti hizmetlerini ve tedavi seçeneklerini, ayrıca sıkça sorulan sorular bölümünü, bir blogu ve iletişim ile danışma randevusu sistemini sunar.",
           "tags": [
             "Next.js",
-            "Responsive Tasarım",
+            "Duyarlı Tasarım",
             "SEO",
             "Arapça / İngilizce"
           ]
         },
         "bonianAlfakhamah": {
-          "name": "Bonian Al Fakhama",
+          "name": "Bonian Alfakhamah",
           "href": "https://bonianalfakhamah.com/",
-          "description": "İnşaat ve gayrimenkul sektöründe faaliyet gösteren bir şirket için tasarım, geliştirme ve içerik yönetim sistemi entegrasyonunu kapsayan kapsamlı bir web sitesi.",
+          "description": "İnşaat ve gayrimenkul sektöründe faaliyet gösteren bir şirket için WordPress ile web sitesi tasarladım ve geliştirdim; sayfaların güncellenmesini ve site içeriğinin yönetilmesini kolaylaştırmak için bir içerik yönetim sistemi entegre ettim.",
           "tags": [
             "WordPress",
-            "Full-Stack"
+            "CMS",
+            "Duyarlı Tasarım"
           ]
         },
         "pixelForge": {
           "name": "PixelForge",
           "href": "https://pixelforge-eta-gray.vercel.app/",
-          "description": "Next.js kullanılarak geliştirilen, doğrudan tarayıcı üzerinden çalışan açık kaynaklı bir görsel düzenleyici. HTML Canvas API aracılığıyla istemci tarafında yüksek verimlilikle görsel işleme üzerine odaklanır; düzenleme özellikleri ve kullanıcı deneyimi sürekli geliştirilmektedir.",
+          "description": "Next.js ve HTML Canvas API kullanarak doğrudan tarayıcıda çalışan açık kaynaklı bir görüntü düzenleyici geliştirdim; görüntü işleme istemci tarafında yapılır ve görüntülerin harici bir sunucuya yüklenmesine gerek kalmadan etkileşimli düzenleme araçları sunulur.",
           "tags": [
             "Next.js",
-            "Canvas API",
+            "HTML Canvas API",
             "Açık Kaynak"
-          ]
-        },
-        "imaginov": {
-          "name": "Imaginov",
-          "description": "Next.js ve NestJS kullanılarak bağımsız olarak tasarlanıp geliştirilen, yapay zekâ destekli bir SaaS platformu. Yapay zekâ teknolojilerinin entegrasyonuna, ölçeklenebilir yazılım mimarisine ve geliştiriciler için modern iş araçlarının oluşturulmasına odaklanır. Proje özeldir ve geliştirme aşamasındadır.",
-          "tags": [
-            "Next.js",
-            "NestJS",
-            "Yapay Zekâ Entegrasyonu"
           ]
         }
       }
@@ -747,18 +723,18 @@
     "Achievements": {
       "title": "Başarılar",
       "items": {
-        "item1": "Eğitim, enerji yönetimi ve ödeme sistemleri alanlarında web uygulamalarının geliştirilmesine ve yayına alınmasına katkıda bulunmak.",
-        "item2": "Next.js, NestJS, React ve Laravel kullanarak frontend ve backend bileşenlerini kapsayan uçtan uca web uygulamaları geliştirmek.",
-        "item3": "Suudi Arabistan ve Türkiye'deki müşteriler ve şirketlerle iş birliği yaparak dijital projeler gerçekleştirmek.",
-        "item4": "Gereksinim analizinden çözüm tasarımına, geliştirme, test ve dağıtım süreçlerine kadar yazılım geliştirmenin farklı aşamalarında yer almak.",
-        "item5": "Yapay zekâ teknolojilerini keşfetmek ve Büyük Dil Modellerini (LLM) web uygulamalarına entegre etmek."
+        "item1": "Eğitim, enerji yönetimi ve çevrim içi ödeme sistemleri dahil çeşitli sektörler için yazılım çözümleri geliştirme konusunda uygulamalı deneyim kazandım.",
+        "item2": "Mevcut sistem ve uygulamaların geliştirilmesine ve yeniden inşasına katkıda bulundum; teknik mimarilerini iş gereksinimlerine uygun şekilde iyileştirdim.",
+        "item3": "Hem Suudi hem Türk iş ortamlarında teknik projeler ve iş birlikleri üzerinde çalıştım ve çeşitli iş gereksinimleri ile ihtiyaçlarıyla ilgilendim.",
+        "item4": "JavaScript, TypeScript, React, Next.js, Node.js, NestJS ve Laravel dahil birçok teknoloji ve çatıda deneyim kazandım.",
+        "item5": "Yapay zekâ araçlarını ve büyük dil modellerini (LLM) yazılım geliştirme iş akışlarında ve uygulama geliştirmede kullanma konusundaki deneyimimi genişlettim."
       }
     },
     "Contact": {
       "label": "İletişim",
-      "title": "Birlikte",
-      "highlight": "Harika Bir Şey İnşa Edelim",
-      "description": "Yazılım mühendisliği alanındaki iş fırsatlarına ve dijital projelerde freelance iş birliklerine açığım. Ekibinize katılacak bir yazılım mühendisi arıyorsanız veya projenizi geliştirmek istiyorsanız benimle iletişime geçebilirsiniz.",
+      "title": "Birlikte harika bir şey",
+      "highlight": "inşa edelim",
+      "description": "Yazılım mühendisliği iş fırsatlarına ve dijital projelerde serbest çalışma iş birliklerine açığım. Ekibinize katılacak bir yazılım mühendisi arıyorsanız ya da projenizi geliştirmek istiyorsanız, sizinle iletişime geçmekten memnuniyet duyarım.",
       "emailLabel": "{email} adresine e-posta gönder",
       "githubLabel": "Halim Shabalout'un GitHub profilini ziyaret et",
       "linkedinLabel": "Halim Shabalout'un LinkedIn profilini ziyaret et",
@@ -767,51 +743,51 @@
     "Footer": {
       "name": "Halim Shabalout",
       "copyright": "Tüm hakları saklıdır.",
-      "builtWith": "Next.js ve Tailwind CSS ile geliştirilmiştir."
+      "builtWith": "Next.js ve Tailwind CSS ile geliştirildi"
     }
   },
   "de": {
     "SEO": {
-      "title": "Halim Shabalout | Full-Stack Softwareentwickler",
-      "description": "Halim Shabalout ist Softwareentwickler in Dschidda, Saudi-Arabien. Er spezialisiert sich auf TypeScript, Next.js, React, NestJS, Node.js und KI-gestützte Webanwendungen.",
-      "ogTitle": "Halim Shabalout | Softwareentwickler",
-      "ogDescription": "Entdecken Sie das Portfolio von Halim Shabalout mit modernen Webanwendungen, skalierbaren Systemen und KI-gestützten Lösungen."
+      "title": "Halim Shabalout | Softwareingenieur & Full-Stack-Entwickler",
+      "description": "Halim Shabalout, Softwareingenieur in Dschidda, spezialisiert auf die Entwicklung von Webanwendungen mit TypeScript, Next.js, React und NestJS sowie auf integrierte Systeme und KI-Lösungen.",
+      "ogTitle": "Halim Shabalout | Softwareingenieur",
+      "ogDescription": "Entdecken Sie die Arbeiten und Erfahrungen von Halim Shabalout in den Bereichen Softwareentwicklung, Webanwendungen, integrierte Systeme und KI-Lösungen."
     },
     "Navbar": {
       "about": "Über mich",
       "stack": "Technologien",
-      "experience": "Berufserfahrung",
+      "experience": "Erfahrung",
       "projects": "Projekte",
       "achievements": "Erfolge",
       "contact": "Kontakt",
       "resume": "Lebenslauf",
-      "toggleMenu": "Menü öffnen",
+      "toggleMenu": "Menü umschalten",
       "brandName": "Halim Shabalout"
     },
     "Hero": {
       "name": "Halim Shabalout",
-      "title": "Softwareentwickler",
-      "subtitle": "Full-Stack Developer",
+      "title": "Softwareingenieur",
+      "subtitle": "Full-Stack-Entwicklung | Digitale Transformation & Geschäftslösungen | Künstliche Intelligenz",
       "status": "Offen für berufliche Möglichkeiten",
       "yearsOfExperience": "4+ Jahre",
       "location": "Dschidda, Saudi-Arabien",
-      "heroBio": "Ich bin Softwareentwickler und beschäftige mich mit dem Entwurf und der Entwicklung von Webanwendungen und integrierten Systemen. Dabei verwandle ich geschäftliche Anforderungen in praktische und skalierbare Softwarelösungen. Mein Fokus liegt auf der Entwicklung zuverlässiger Produkte, die technische Qualität mit Benutzerfreundlichkeit verbinden. Zudem nutze ich KI-Technologien, um effizientere und wirkungsvollere Lösungen zu entwickeln.",
-      "letsTalk": "Kontakt aufnehmen",
+      "heroBio": "Softwareingenieur mit mehr als 4 Jahren Erfahrung in der Entwicklung integrierter Webanwendungen, digitaler Produkte und Geschäftslösungen. Ich helfe Unternehmen, ihre betrieblichen Anforderungen und Herausforderungen in praxistaugliche digitale Lösungen zu verwandeln, von der Entwicklung individueller Anwendungen und Systeme bis zur Automatisierung von Arbeitsabläufen und der Unterstützung der digitalen Transformation. Mein Fokus liegt darauf, das Problem zu verstehen, die passende technische Lösung zu bestimmen und zuverlässige, skalierbare Produkte mit echtem Geschäftswert zu liefern. Dabei erkunde ich auch, wie sich KI für intelligentere Lösungen einsetzen lässt.",
+      "letsTalk": "Lass uns sprechen",
       "downloadCV": "Lebenslauf herunterladen",
       "downloadLabel": "Lebenslauf von Halim Shabalout herunterladen",
       "githubLabel": "Mein GitHub-Profil besuchen",
       "linkedinLabel": "Mein LinkedIn-Profil besuchen",
-      "emailLabel": "Per E-Mail kontaktieren",
-      "scrollLabel": "Zum Abschnitt Über mich navigieren"
+      "emailLabel": "Mir eine E-Mail schreiben",
+      "scrollLabel": "Zum Abschnitt „Über mich“ springen"
     },
     "About": {
       "title": "Über mich",
-      "summary": "Full-Stack-Softwareentwickler mit über 4 Jahren Erfahrung in der Entwicklung von Weblösungen mit TypeScript, Next.js, React, Node.js und NestJS. Ich verfüge über Erfahrung in der Entwicklung von RESTful APIs, im Entwurf von Backend-Systemen sowie in der Erstellung moderner, skalierbarer und wartbarer Anwendungen. Mein besonderes Interesse gilt der Integration von KI-Technologien in Webanwendungen und der Entwicklung praxisorientierter Lösungen, die geschäftliche Anforderungen erfüllen.",
-      "description": "Ich bin davon überzeugt, dass gute Software mehr bedeutet als nur funktionierenden Code zu schreiben. Sie erfordert die Entwicklung zuverlässiger und wartbarer Lösungen, die einen echten Mehrwert für Nutzer und Unternehmen schaffen. Ich arbeite gerne in verschiedenen Bereichen der Softwareentwicklung – vom Entwurf von Backend-Systemen und der API-Architektur bis hin zur Entwicklung moderner Benutzeroberflächen. Dabei strebe ich danach, meine Fähigkeiten kontinuierlich weiterzuentwickeln und neue Technologien zu erkunden, insbesondere im Bereich der künstlichen Intelligenz.",
+      "summary": "Softwareingenieur mit mehr als 4 Jahren Erfahrung in Full-Stack-Entwicklung, digitalen Produkten und Geschäftslösungen. Mit TypeScript, JavaScript, React, Next.js, Node.js und NestJS entwickle ich Webanwendungen, Backend-Systeme und Softwarelösungen, die Unternehmen helfen, ihre Abläufe und ihre Effizienz zu verbessern. Mir liegt daran, technische Expertise mit einem Verständnis für geschäftliche Anforderungen zu verbinden und das praktische Potenzial von KI in der Produktentwicklung und bei digitalen Lösungen zu erkunden.",
+      "description": "Ich bin überzeugt, dass die Rolle eines Softwareingenieurs über das Schreiben von Code hinausgeht: Sie beginnt damit, das Problem und die Anforderungen des Geschäfts zu verstehen, die passende Lösung zu bestimmen und sie in ein zuverlässiges, skalierbares digitales Produkt zu verwandeln. Ich arbeite gern in allen Phasen der Softwareentwicklung, von der Anforderungsanalyse über den Entwurf von Backend und Datenbank bis zum Bau von Benutzeroberflächen und der Integration von Diensten. Außerdem interessieren mich digitale Transformation, Prozessautomatisierung und der Einsatz moderner Technologien, einschließlich KI, um Lösungen mit echtem Mehrwert für Unternehmen und Nutzer zu schaffen. Ich arbeite kontinuierlich daran, meine technischen Fähigkeiten zu verbessern und meine Expertise in Softwareentwicklung und digitalen Lösungen auszubauen.",
       "education": {
         "title": "Ausbildung",
         "school": "Fırat-Universität — Elazığ, Türkei",
-        "degree": "Bachelor of Science in Software Engineering",
+        "degree": "Bachelor in Softwaretechnik",
         "dates": "2018 – 2022"
       },
       "languages": {
@@ -841,14 +817,14 @@
       }
     },
     "TechStack": {
-      "title": "Technologien und Tools",
+      "title": "Technologien & Werkzeuge",
       "categories": {
         "Frontend": "Frontend-Entwicklung",
         "Backend": "Backend-Entwicklung",
-        "Database & ORM": "Datenbanken und ORM-Tools",
-        "DevOps & Cloud": "DevOps und Cloud-Dienste",
-        "Practices": "Softwareentwicklungspraktiken und Standards",
-        "Other": "Weitere Technologien und Tools"
+        "Database & ORM": "Datenbanken & ORMs",
+        "DevOps & Cloud": "Infrastruktur & Cloud-Dienste",
+        "Practices": "Entwicklungspraktiken & Standards",
+        "Other": "Weitere Technologien & Werkzeuge"
       }
     },
     "Experience": {
@@ -857,24 +833,24 @@
       "projectTypes": {
         "product": "Kommerzielles Produkt",
         "personal": "Persönliches Projekt",
-        "private": "Vertrauliches Projekt"
+        "private": "Privates Projekt"
       },
       "jobs": {
         "freelance": {
-          "role": "Freiberuflicher Softwareentwickler und individuelle Projekte",
-          "company": "Freiberuflich",
+          "role": "Freiberuflicher Softwareentwickler & eigene Projekte",
+          "company": "Selbstständig",
           "website": null,
           "location": "Dschidda, Saudi-Arabien",
-          "dates": "September 2024 – Heute",
+          "dates": "September 2024 – heute",
           "projects": [],
           "points": [
-            "Konzeption und Entwicklung ganzheitlicher Webanwendungen – von der Anforderungsanalyse und dem Entwurf der technischen Architektur bis hin zu Entwicklung, Tests und Deployment.",
-            "Einsatz von KI-Tools, Large Language Models (LLMs) und Prompt Engineering zur Optimierung von Softwareentwicklungsprozessen, Beschleunigung der Feature-Entwicklung sowie Unterstützung bei Fehleranalysen und technischer Recherche.",
-            "Entwicklung von Imaginov, einem persönlichen KI-gestützten SaaS-Projekt, mit NestJS für das Backend und Next.js für das Frontend."
+            "Entwurf und Entwicklung integrierter Webanwendungen, von Benutzeroberflächen über Backend-Dienste bis zu APIs, für skalierbare und wartbare Lösungen.",
+            "Einsatz von KI-Werkzeugen, großen Sprachmodellen (LLMs) und Prompt Engineering, um die Entwicklungsproduktivität zu steigern, Aufgaben schneller umzusetzen und Analyse sowie technische Problemlösung zu verbessern.",
+            "Arbeit an eigenen Softwareprojekten und Umsetzung technischer Ideen von den ersten Anfängen bis zu praxistauglichen Produkten, mit Schwerpunkt auf kontinuierlichem Lernen, Kompetenzaufbau und dem Schritthalten mit modernen Technologien."
           ]
         },
         "aarti": {
-          "role": "Softwareentwickler",
+          "role": "Softwareingenieur",
           "company": "Aarti Muhendislik",
           "website": "https://aartimuhendislik.com/index-en.html",
           "location": "Mersin, Türkei",
@@ -882,15 +858,15 @@
           "projects": [
             {
               "name": "Intel 50001",
-              "description": "Ein Software-System für das Energiemanagement gemäß ISO 50001, mit dem Unternehmen ihren Energieverbrauch überwachen, Daten analysieren, Potenziale zur Effizienzsteigerung identifizieren und Kosten reduzieren können.",
+              "description": "Ein Energiemanagementsystem nach ISO 50001, mit dem Organisationen ihren Energieverbrauch überwachen, Daten analysieren und Möglichkeiten zur Effizienzsteigerung und Kostensenkung erkennen können.",
               "url": null,
               "type": "private"
             }
           ],
           "points": [
-            "Entwicklung eines Energiemanagementsystems für Esan, ein Unternehmen der Eczacıbaşı-Gruppe, durch die Implementierung von RESTful APIs mit Laravel sowie interaktiven Dashboards mit React.js und Redux.",
-            "Einrichtung der Entwicklungsumgebung mit Docker, wodurch Probleme bei der Umgebungskonfiguration reduziert und die Einarbeitung neuer Entwickler beschleunigt wurden.",
-            "Konzeption und Implementierung neuer Funktionen zur Verbesserung der Leistung von Überwachungssystemen und der Zuverlässigkeit industrieller Energiedaten."
+            "Entwicklung eines Energiemanagementsystems für Esan, ein Unternehmen der Eczacıbaşı-Gruppe, mit RESTful APIs in Laravel und interaktiven Dashboards mit React.js und Redux.",
+            "Einrichtung der Entwicklungsumgebung mit Docker, wodurch Probleme bei der Umgebungseinrichtung verringert und die Einarbeitung neuer Entwickler beschleunigt wurden.",
+            "Entwurf und Umsetzung neuer Funktionen, die die Leistung der Überwachungssysteme und die Zuverlässigkeit industrieller Energiedaten verbessert haben."
           ]
         },
         "paracim": {
@@ -902,15 +878,15 @@
           "projects": [
             {
               "name": "Tahsilate",
-              "description": "Eine Plattform für den elektronischen Zahlungseinzug und Online-Zahlungslösungen, einschließlich Virtual POS.",
+              "description": "Eine Plattform für Online-Zahlungseinzug mit Internet-Zahlungslösungen, einschließlich eines Virtual-POS-Dienstes.",
               "url": "https://tahsilate.com/",
               "type": "product"
             }
           ],
           "points": [
-            "Übernahme der Verantwortung für die Softwareentwicklung des Projekts und Mitwirkung am vollständigen Neuaufbau der Virtual-POS-Plattform mit Laravel und Vue.js bis zur Veröffentlichung der neuen Version.",
-            "Organisation und Verteilung von Entwicklungsaufgaben innerhalb des Teams, Überwachung der Umsetzung sowie Abstimmung technischer Anforderungen und Entwicklungsphasen.",
-            "Mitwirkung an der Entwicklung von APIs und deren Anbindung an Zahlungsdienste sowie Unterstützung bei Tests und Fehlerbehebung zur Sicherstellung der Systemstabilität."
+            "Leitung der Softwareseite des Projekts und Mitwirkung am kompletten Neuaufbau der Virtual-POS-Plattform mit Laravel und Vue.js bis zum Start der neuen Version.",
+            "Organisation und Verteilung der Entwicklungsaufgaben im Team sowie Nachverfolgung der Umsetzung, dazu Koordination der technischen Anforderungen und der Projektphasen.",
+            "Mitwirkung an der Entwicklung von APIs und deren Anbindung an Zahlungsdienste sowie Testen des Systems und Beheben von Problemen, um seine Stabilität sicherzustellen."
           ]
         },
         "logicalDefense": {
@@ -921,9 +897,9 @@
           "dates": "April 2022 – April 2023",
           "projects": [],
           "points": [
-            "Konzeption und Entwicklung einer umfassenden Online-Lernplattform zur Verwaltung von Unterrichtseinheiten, Prüfungen und Aufgaben mit Laravel 8 im Backend und Angular 14 im Frontend.",
-            "Entwurf und Dokumentation von RESTful APIs zur Unterstützung der Echtzeit-Bereitstellung von Inhalten und zur Nachverfolgung des Lernfortschritts der Nutzer.",
-            "Entwicklung von Kundenwebsites mit WordPress, einschließlich der Erstellung individueller Themes und der Integration erforderlicher Plugins."
+            "Entwurf und Entwicklung einer integrierten E-Learning-Plattform zur Verwaltung von Lektionen, Prüfungen und Aufgaben, mit Laravel 8 im Backend und Angular 14 im Frontend.",
+            "Entwurf und Dokumentation von RESTful APIs für die Echtzeit-Bereitstellung von Inhalten und die Verfolgung des Nutzerfortschritts.",
+            "Umsetzung von Kundenwebsites mit WordPress, einschließlich der Entwicklung individueller Themes und der Integration der erforderlichen Plugins."
           ]
         }
       }
@@ -940,7 +916,7 @@
         "jeddahMarble": {
           "name": "Jeddah Marble",
           "href": "https://jeddahmarble.com/",
-          "description": "Eine umfassende digitale Plattform für ein auf Marmorlieferungen spezialisiertes Unternehmen, entwickelt mit Next.js, NestJS, PostgreSQL und Prisma. Sie umfasst ein maßgeschneidertes Content- und Produktmanagementsystem, responsive Benutzeroberflächen sowie Kommunikationsintegrationen zur einfachen Bearbeitung von Kundenanfragen.",
+          "description": "Entwicklung einer digitalen Plattform für ein Unternehmen, das Marmor liefert, mit Next.js, NestJS, PostgreSQL und Prisma. Die Plattform umfasst ein Frontend zur Präsentation von Produkten und Dienstleistungen, ein individuelles System zur Verwaltung von Inhalten und Produkten sowie Kommunikationsintegrationen, die den Eingang von Kundenanfragen erleichtern.",
           "tags": [
             "Next.js",
             "NestJS",
@@ -951,7 +927,7 @@
         "etimadPoint": {
           "name": "Etimad Point",
           "href": "https://etimadpoint.cloud/ar",
-          "description": "Eine umfassende Business-Plattform, konzipiert und entwickelt mit Next.js, NestJS und MySQL. Sie bietet responsive Benutzeroberflächen, RESTful APIs und eine skalierbare Backend-Architektur zur Unterstützung digitaler Inhalte und geschäftlicher Prozesse.",
+          "description": "Entwurf und Entwicklung einer Business-Plattform mit Next.js, NestJS und MySQL, mit responsiven Benutzeroberflächen und RESTful APIs sowie einem Backend, das Inhaltsverwaltung und Geschäftsprozesse auf Arabisch und Englisch unterstützt.",
           "tags": [
             "Next.js",
             "NestJS",
@@ -961,42 +937,34 @@
           ]
         },
         "makkahOrthodontist": {
-          "name": "Makkah Orthodontist",
+          "name": "Dr. Ayman Zain – Kieferorthopäde",
           "href": "https://makkahorthodontist.com/ar",
-          "description": "Eine Website für ein auf Kieferorthopädie spezialisiertes Zentrum, entwickelt mit Next.js und Unterstützung für Arabisch und Englisch. Sie umfasst Informationsseiten zu Leistungen und Ärzten, die Präsentation visueller Inhalte sowie Suchmaschinenoptimierung (SEO) und Performance-Optimierungen, damit Patienten leichter auf Informationen und Dienstleistungen zugreifen können.",
+          "description": "Entwicklung einer Informationswebsite für Dr. Ayman Zain, Kieferorthopäde, mit Next.js und Unterstützung für Arabisch und Englisch. Die Website stellt den Werdegang und die Erfahrung des Arztes, kieferorthopädische Leistungen und Behandlungsoptionen vor und bietet einen FAQ-Bereich, einen Blog sowie ein System für Kontaktaufnahme und Terminbuchung für Beratungen.",
           "tags": [
             "Next.js",
-            "Responsive Design",
+            "Responsives Design",
             "SEO",
             "Arabisch / Englisch"
           ]
         },
         "bonianAlfakhamah": {
-          "name": "Bonian Al Fakhama",
+          "name": "Bonian Alfakhamah",
           "href": "https://bonianalfakhamah.com/",
-          "description": "Eine umfassende Website für ein Unternehmen aus der Bau- und Immobilienbranche, einschließlich Webdesign, Entwicklung und Integration eines Content-Management-Systems.",
+          "description": "Entwurf und Entwicklung einer Website für ein Bau- und Immobilienunternehmen mit WordPress und integriertem Content-Management-System, damit Seiten leicht aktualisiert und die Inhalte der Website verwaltet werden können.",
           "tags": [
             "WordPress",
-            "Full-Stack"
+            "CMS",
+            "Responsives Design"
           ]
         },
         "pixelForge": {
           "name": "PixelForge",
           "href": "https://pixelforge-eta-gray.vercel.app/",
-          "description": "Ein Open-Source-Bildeditor, der direkt im Browser ausgeführt wird und mit Next.js entwickelt wurde. Der Schwerpunkt liegt auf einer effizienten clientseitigen Bildverarbeitung mithilfe der HTML Canvas API. Die Bearbeitungsfunktionen und die Benutzererfahrung werden kontinuierlich weiterentwickelt und verbessert.",
+          "description": "Entwicklung eines quelloffenen Bildeditors, der direkt im Browser läuft, mit Next.js und der HTML Canvas API. Die Bildverarbeitung erfolgt clientseitig und bietet interaktive Bearbeitungswerkzeuge, ohne dass Bilder auf einen externen Server hochgeladen werden müssen.",
           "tags": [
             "Next.js",
-            "Canvas API",
+            "HTML Canvas API",
             "Open Source"
-          ]
-        },
-        "imaginov": {
-          "name": "Imaginov",
-          "description": "Eine KI-gestützte SaaS-Plattform, die eigenständig mit Next.js und NestJS konzipiert und entwickelt wird. Der Fokus liegt auf der Integration von KI-Technologien, einer skalierbaren Softwarearchitektur und der Entwicklung moderner Arbeitstools für Entwickler. Das Projekt ist privat und befindet sich noch in der Entwicklung.",
-          "tags": [
-            "Next.js",
-            "NestJS",
-            "KI-Integration"
           ]
         }
       }
@@ -1004,35 +972,35 @@
     "Achievements": {
       "title": "Erfolge",
       "items": {
-        "item1": "Mitwirkung an der Entwicklung und Veröffentlichung von Webanwendungen in den Bereichen Bildung, Energiemanagement und Zahlungssysteme.",
-        "item2": "Entwicklung ganzheitlicher Webanwendungen mit Frontend- und Backend-Komponenten unter Verwendung von Next.js, NestJS, React und Laravel.",
-        "item3": "Umsetzung digitaler Projekte und Zusammenarbeit mit Kunden und Unternehmen in Saudi-Arabien und der Türkei.",
-        "item4": "Mitwirkung an verschiedenen Phasen der Softwareentwicklung – von der Anforderungsanalyse und Lösungsplanung bis hin zu Entwicklung, Tests und Deployment.",
-        "item5": "Erkundung und Anwendung von KI-Technologien sowie Integration von Large Language Models (LLMs) in Webanwendungen."
+        "item1": "Praktische Erfahrung in der Entwicklung von Softwarelösungen für verschiedene Branchen, darunter Bildung, Energiemanagement und Online-Zahlungssysteme.",
+        "item2": "Mitwirkung an der Weiterentwicklung und am Neuaufbau bestehender Systeme und Anwendungen sowie Verbesserung ihrer technischen Architektur entsprechend den Geschäftsanforderungen.",
+        "item3": "Arbeit an technischen Projekten und Kooperationen in saudischen und türkischen Arbeitsumgebungen und Umgang mit vielfältigen geschäftlichen Anforderungen und Bedürfnissen.",
+        "item4": "Erfahrung mit zahlreichen Technologien und Frameworks, darunter JavaScript, TypeScript, React, Next.js, Node.js, NestJS und Laravel.",
+        "item5": "Ausbau der Expertise im Einsatz von KI-Werkzeugen und großen Sprachmodellen (LLMs) in Entwicklungs-Workflows und bei der Anwendungsentwicklung."
       }
     },
     "Contact": {
       "label": "Kontakt",
-      "title": "Lass uns etwas",
-      "highlight": "Großartiges gemeinsam schaffen",
-      "description": "Ich bin offen für berufliche Möglichkeiten im Bereich Softwareentwicklung sowie für freiberufliche Kooperationen an digitalen Projekten. Wenn Sie einen Softwareentwickler für Ihr Team suchen oder Ihr Projekt weiterentwickeln möchten, freue ich mich auf Ihre Nachricht.",
+      "title": "Lass uns gemeinsam etwas",
+      "highlight": "Großartiges bauen",
+      "description": "Offen für Stellenangebote im Bereich Softwareentwicklung und für freiberufliche Zusammenarbeit an digitalen Projekten. Wenn Sie einen Softwareingenieur für Ihr Team suchen oder Ihr Projekt entwickeln möchten, freue ich mich auf Ihre Nachricht.",
       "emailLabel": "E-Mail an {email} senden",
-      "githubLabel": "Das GitHub-Profil von Halim Shabalout besuchen",
-      "linkedinLabel": "Das LinkedIn-Profil von Halim Shabalout besuchen",
+      "githubLabel": "GitHub-Profil von Halim Shabalout besuchen",
+      "linkedinLabel": "LinkedIn-Profil von Halim Shabalout besuchen",
       "location": "Dschidda, Saudi-Arabien"
     },
     "Footer": {
       "name": "Halim Shabalout",
       "copyright": "Alle Rechte vorbehalten.",
-      "builtWith": "Entwickelt mit Next.js und Tailwind CSS"
+      "builtWith": "Erstellt mit Next.js und Tailwind CSS"
     }
   },
   "es": {
     "SEO": {
-      "title": "Halim Shabalout | Ingeniero de Software Full-Stack",
-      "description": "Halim Shabalout es ingeniero de software en Yeda, Arabia Saudita, especializado en TypeScript, Next.js, React, NestJS, Node.js y aplicaciones web impulsadas por inteligencia artificial.",
-      "ogTitle": "Halim Shabalout | Ingeniero de Software",
-      "ogDescription": "Descubre el portafolio de Halim Shabalout, con proyectos de aplicaciones web modernas, sistemas escalables y soluciones basadas en inteligencia artificial."
+      "title": "Halim Shabalout | Ingeniero de software y desarrollador Full-Stack",
+      "description": "Halim Shabalout, ingeniero de software en Yeda especializado en el desarrollo de aplicaciones web con TypeScript, Next.js, React y NestJS, en la creación de sistemas integrados y en soluciones de inteligencia artificial.",
+      "ogTitle": "Halim Shabalout | Ingeniero de software",
+      "ogDescription": "Conoce el trabajo y la experiencia de Halim Shabalout en ingeniería de software, desarrollo de aplicaciones web, sistemas integrados y soluciones de inteligencia artificial."
     },
     "Navbar": {
       "about": "Sobre mí",
@@ -1042,31 +1010,31 @@
       "achievements": "Logros",
       "contact": "Contacto",
       "resume": "Currículum",
-      "toggleMenu": "Abrir menú",
+      "toggleMenu": "Abrir/cerrar menú",
       "brandName": "Halim Shabalout"
     },
     "Hero": {
       "name": "Halim Shabalout",
-      "title": "Ingeniero de Software",
-      "subtitle": "Full-Stack Developer",
-      "status": "Abierto a oportunidades profesionales",
+      "title": "Ingeniero de software",
+      "subtitle": "Desarrollo Full-Stack | Transformación digital y soluciones empresariales | Inteligencia artificial",
+      "status": "Disponible para oportunidades profesionales",
       "yearsOfExperience": "4+ años",
       "location": "Yeda, Arabia Saudita",
-      "heroBio": "Soy ingeniero de software y me dedico al diseño y desarrollo de aplicaciones web y sistemas integrados, transformando las necesidades empresariales en soluciones de software prácticas y escalables. Me enfoco en crear productos fiables que combinan calidad de ingeniería y facilidad de uso, aprovechando las tecnologías de inteligencia artificial para desarrollar soluciones más eficientes y eficaces.",
+      "heroBio": "Ingeniero de software con más de 4 años de experiencia en la creación de aplicaciones web integradas, productos digitales y soluciones empresariales. Ayudo a las empresas a convertir sus necesidades y desafíos operativos en soluciones digitales prácticas, desde el desarrollo de aplicaciones y sistemas a medida hasta la automatización de flujos de trabajo y el apoyo a la transformación digital. Me centro en entender el problema, definir la solución técnica adecuada y entregar productos fiables y escalables que aporten valor real al negocio, al tiempo que exploro el potencial de la inteligencia artificial para crear soluciones más inteligentes.",
       "letsTalk": "Hablemos",
       "downloadCV": "Descargar currículum",
       "downloadLabel": "Descargar el currículum de Halim Shabalout",
       "githubLabel": "Visitar mi perfil de GitHub",
       "linkedinLabel": "Visitar mi perfil de LinkedIn",
-      "emailLabel": "Contactarme por correo electrónico",
+      "emailLabel": "Escribirme por correo electrónico",
       "scrollLabel": "Ir a la sección Sobre mí"
     },
     "About": {
       "title": "Sobre mí",
-      "summary": "Ingeniero de software Full-Stack con más de 4 años de experiencia en el desarrollo de soluciones web utilizando TypeScript, Next.js, React, Node.js y NestJS. Cuento con experiencia en el desarrollo de RESTful APIs, el diseño de sistemas backend y la creación de aplicaciones modernas, escalables y fáciles de mantener. Me interesa integrar tecnologías de inteligencia artificial en aplicaciones web y desarrollar soluciones prácticas que respondan a las necesidades empresariales.",
-      "description": "Creo que un buen software no consiste únicamente en escribir código funcional, sino en desarrollar soluciones fiables, mantenibles y capaces de aportar un valor real a los usuarios y a las empresas. Disfruto trabajando en diferentes áreas del desarrollo de software, desde el diseño de sistemas backend y la arquitectura de APIs hasta la creación de interfaces de usuario modernas. Busco mejorar continuamente mis habilidades y explorar nuevas tecnologías, especialmente en el campo de la inteligencia artificial.",
+      "summary": "Ingeniero de software con más de 4 años de experiencia en desarrollo full-stack, productos digitales y soluciones empresariales. Trabajo con TypeScript, JavaScript, React, Next.js, Node.js y NestJS para crear aplicaciones web, sistemas backend y soluciones de software que ayudan a las empresas a mejorar sus operaciones y su eficiencia. Me interesa combinar la experiencia técnica con la comprensión de las necesidades del negocio, y explorar el potencial práctico de la inteligencia artificial en el desarrollo de productos y soluciones digitales.",
+      "description": "Creo que el papel de un ingeniero de software va más allá de escribir código: empieza por entender el problema y las necesidades del negocio, después identificar la solución adecuada y convertirla en un producto digital fiable y escalable. Disfruto trabajando en las distintas etapas del desarrollo de software, desde el análisis de requisitos y el diseño del backend y las bases de datos hasta la construcción de interfaces de usuario y la integración de servicios. También me interesan la transformación digital, la automatización de procesos y el uso de tecnologías modernas, incluida la inteligencia artificial, para crear soluciones que aporten valor real a las empresas y a los usuarios. Trabajo continuamente en mejorar mis habilidades técnicas y ampliar mi experiencia en ingeniería de software y soluciones digitales.",
       "education": {
-        "title": "Formación académica",
+        "title": "Formación",
         "school": "Universidad de Fırat — Elazığ, Turquía",
         "degree": "Grado en Ingeniería de Software",
         "dates": "2018 – 2022"
@@ -1076,7 +1044,7 @@
         "items": [
           {
             "name": "Árabe",
-            "level": "Nativo"
+            "level": "Lengua materna"
           },
           {
             "name": "Turco",
@@ -1100,11 +1068,11 @@
     "TechStack": {
       "title": "Tecnologías y herramientas",
       "categories": {
-        "Frontend": "Desarrollo Frontend",
-        "Backend": "Desarrollo Backend",
-        "Database & ORM": "Bases de datos y herramientas ORM",
-        "DevOps & Cloud": "DevOps y servicios en la nube",
-        "Practices": "Prácticas y estándares de desarrollo de software",
+        "Frontend": "Desarrollo frontend",
+        "Backend": "Desarrollo backend",
+        "Database & ORM": "Bases de datos y ORM",
+        "DevOps & Cloud": "Infraestructura y servicios en la nube",
+        "Practices": "Prácticas y estándares de ingeniería",
         "Other": "Otras tecnologías y herramientas"
       }
     },
@@ -1118,56 +1086,56 @@
       },
       "jobs": {
         "freelance": {
-          "role": "Desarrollador de software freelance y proyectos privados",
-          "company": "Freelance",
+          "role": "Desarrollador de software freelance y proyectos propios",
+          "company": "Trabajo autónomo",
           "website": null,
           "location": "Yeda, Arabia Saudita",
-          "dates": "Septiembre de 2024 – Actualidad",
+          "dates": "Septiembre de 2024 – actualidad",
           "projects": [],
           "points": [
-            "Diseño y desarrollo de aplicaciones web completas, desde el análisis de requisitos y el diseño de la arquitectura técnica hasta el desarrollo, las pruebas y el despliegue.",
-            "Uso de herramientas de inteligencia artificial, modelos de lenguaje de gran tamaño (LLMs) e ingeniería de prompts para optimizar los flujos de trabajo de desarrollo, acelerar la implementación de funcionalidades y facilitar el análisis de errores y la investigación técnica.",
-            "Desarrollo de Imaginov, un proyecto SaaS personal basado en inteligencia artificial, utilizando NestJS para el backend y Next.js para el frontend."
+            "Diseño y desarrollo de aplicaciones web integradas, desde las interfaces de usuario hasta los servicios backend y las APIs, para ofrecer soluciones escalables y mantenibles.",
+            "Uso de herramientas de IA, modelos de lenguaje de gran tamaño (LLM) e ingeniería de prompts para aumentar la productividad en el desarrollo, acelerar la ejecución de tareas y mejorar el análisis y la resolución de problemas técnicos.",
+            "Trabajo en proyectos de software independientes y conversión de ideas técnicas, desde sus primeras etapas, en productos prácticos, con foco en el aprendizaje continuo, el desarrollo de habilidades y la actualización con las tecnologías modernas."
           ]
         },
         "aarti": {
-          "role": "Ingeniero de Software",
+          "role": "Ingeniero de software",
           "company": "Aarti Muhendislik",
           "website": "https://aartimuhendislik.com/index-en.html",
           "location": "Mersin, Turquía",
-          "dates": "Octubre de 2023 – Septiembre de 2024",
+          "dates": "Octubre de 2023 – septiembre de 2024",
           "projects": [
             {
               "name": "Intel 50001",
-              "description": "Sistema de software para la gestión energética conforme a la norma ISO 50001, que permite a las organizaciones supervisar el consumo energético, analizar datos, identificar oportunidades de mejora de la eficiencia y reducir costes.",
+              "description": "Sistema de gestión de la energía basado en la norma ISO 50001 que permite a las organizaciones monitorizar el consumo energético, analizar datos e identificar oportunidades para mejorar la eficiencia y reducir costes.",
               "url": null,
               "type": "private"
             }
           ],
           "points": [
-            "Desarrollo de un sistema de gestión energética para Esan, empresa perteneciente al grupo Eczacıbaşı, mediante la creación de RESTful APIs con Laravel y paneles de control interactivos con React.js y Redux.",
-            "Configuración del entorno de desarrollo utilizando Docker, contribuyendo a reducir los problemas relacionados con la configuración de entornos y a agilizar la incorporación de nuevos desarrolladores al proyecto.",
+            "Desarrollo de un sistema de gestión de la energía para Esan, del grupo Eczacıbaşı, con APIs RESTful en Laravel y paneles de control interactivos con React.js y Redux.",
+            "Configuración del entorno de desarrollo con Docker, lo que redujo los problemas de preparación de entornos y aceleró la incorporación de nuevos desarrolladores al proyecto.",
             "Diseño e implementación de nuevas funcionalidades que mejoraron el rendimiento de los sistemas de monitorización y la fiabilidad de los datos energéticos industriales."
           ]
         },
         "paracim": {
-          "role": "Gerente de proyectos de software",
+          "role": "Director de proyecto de software",
           "company": "Paracim",
           "website": "https://paracim.com.tr/",
           "location": "Konya, Turquía",
-          "dates": "Mayo de 2023 – Septiembre de 2023",
+          "dates": "Mayo de 2023 – septiembre de 2023",
           "projects": [
             {
               "name": "Tahsilate",
-              "description": "Plataforma de recaudación de pagos electrónicos y soluciones de pago en línea, incluyendo Virtual POS.",
+              "description": "Plataforma de cobro de pagos en línea que ofrece soluciones de pago por internet, incluido un servicio de TPV virtual (Virtual POS).",
               "url": "https://tahsilate.com/",
               "type": "product"
             }
           ],
           "points": [
-            "Asunción de la responsabilidad del desarrollo de software del proyecto y participación en la reconstrucción completa de la plataforma Virtual POS desde cero utilizando Laravel y Vue.js, hasta el lanzamiento de la nueva versión.",
-            "Organización y distribución de tareas de desarrollo entre los miembros del equipo, seguimiento de su ejecución y coordinación de los requisitos técnicos y las distintas fases del proyecto.",
-            "Participación en el desarrollo de APIs y su integración con servicios de pago, así como en las pruebas y la resolución de problemas para garantizar la estabilidad del sistema."
+            "Liderazgo del área de software del proyecto y participación en la reconstrucción desde cero de la plataforma de TPV virtual con Laravel y Vue.js, hasta el lanzamiento de la nueva versión.",
+            "Organización y reparto de las tareas de desarrollo entre los miembros del equipo y seguimiento de su ejecución, además de la coordinación de los requisitos técnicos y las fases del proyecto.",
+            "Participación en el desarrollo de APIs y su integración con servicios de pago, así como pruebas del sistema y resolución de incidencias para garantizar su estabilidad."
           ]
         },
         "logicalDefense": {
@@ -1175,19 +1143,19 @@
           "company": "Logical Defense",
           "website": "https://www.logdef.com/",
           "location": "Elazığ, Turquía",
-          "dates": "Abril de 2022 – Abril de 2023",
+          "dates": "Abril de 2022 – abril de 2023",
           "projects": [],
           "points": [
-            "Diseño y desarrollo de una plataforma educativa en línea integral para gestionar clases, exámenes y tareas, utilizando Laravel 8 en el backend y Angular 14 en el frontend.",
-            "Diseño y documentación de RESTful APIs para facilitar la entrega de contenidos en tiempo real y el seguimiento del progreso de los usuarios.",
-            "Desarrollo de sitios web para clientes utilizando WordPress, incluyendo la creación de temas personalizados y la integración de los complementos necesarios."
+            "Diseño y desarrollo de una plataforma de aprendizaje en línea integrada para gestionar lecciones, exámenes y tareas, con Laravel 8 en el backend y Angular 14 en el frontend.",
+            "Diseño y documentación de APIs RESTful para ofrecer contenido en tiempo real y seguir el progreso de los usuarios.",
+            "Creación de sitios web para clientes con WordPress, desarrollando temas personalizados e integrando los plugins necesarios."
           ]
         }
       }
     },
     "Projects": {
       "title": "Proyectos destacados",
-      "viewProject": "Ver proyecto {name}",
+      "viewProject": "Ver el proyecto {name}",
       "statuses": {
         "live": "En línea",
         "activeDevelopment": "En desarrollo",
@@ -1195,9 +1163,9 @@
       },
       "items": {
         "jeddahMarble": {
-          "name": "Jeddah Marble",
+          "name": "Mármol de Yeda",
           "href": "https://jeddahmarble.com/",
-          "description": "Plataforma digital integral para una empresa especializada en el suministro de mármol, desarrollada con Next.js, NestJS, PostgreSQL y Prisma. Incluye un sistema personalizado de gestión de contenidos y productos, interfaces adaptables e integración de servicios de comunicación para facilitar la recepción de consultas de clientes.",
+          "description": "Desarrollo de una plataforma digital para una empresa especializada en el suministro de mármol, con Next.js, NestJS, PostgreSQL y Prisma. La plataforma incluye una interfaz para mostrar productos y servicios, un sistema a medida para gestionar contenidos y productos, e integraciones de comunicación que facilitan la recepción de consultas de clientes.",
           "tags": [
             "Next.js",
             "NestJS",
@@ -1208,7 +1176,7 @@
         "etimadPoint": {
           "name": "Etimad Point",
           "href": "https://etimadpoint.cloud/ar",
-          "description": "Plataforma empresarial integral diseñada y desarrollada con Next.js, NestJS y MySQL. Incluye interfaces de usuario adaptables, RESTful APIs y una arquitectura backend escalable para dar soporte a contenidos digitales y procesos empresariales.",
+          "description": "Diseño y desarrollo de una plataforma de negocios con Next.js, NestJS y MySQL, con interfaces de usuario responsivas y APIs RESTful, y un backend que da soporte a la gestión de contenidos y a las operaciones comerciales en árabe e inglés.",
           "tags": [
             "Next.js",
             "NestJS",
@@ -1218,42 +1186,34 @@
           ]
         },
         "makkahOrthodontist": {
-          "name": "Makkah Orthodontist",
+          "name": "Dr. Ayman Zain – Ortodoncista",
           "href": "https://makkahorthodontist.com/ar",
-          "description": "Sitio web para un centro especializado en ortodoncia, desarrollado con Next.js y compatible con árabe e inglés. Incluye páginas informativas sobre servicios y profesionales, presentación de contenido multimedia, optimización para motores de búsqueda (SEO) y mejoras de rendimiento para facilitar el acceso de los pacientes a la información y los servicios.",
+          "description": "Desarrollo de un sitio web informativo para el Dr. Ayman Zain, ortodoncista, con Next.js y soporte en árabe e inglés. El sitio presenta la trayectoria y experiencia del doctor, los servicios y opciones de tratamiento de ortodoncia, además de una sección de preguntas frecuentes, un blog y un sistema de contacto y reserva de consultas.",
           "tags": [
             "Next.js",
-            "Diseño adaptable",
+            "Diseño responsivo",
             "SEO",
             "Árabe / Inglés"
           ]
         },
         "bonianAlfakhamah": {
-          "name": "Bonian Al Fakhama",
+          "name": "Bonian Alfakhamah",
           "href": "https://bonianalfakhamah.com/",
-          "description": "Sitio web integral para una empresa del sector de la construcción y el inmobiliario, que incluyó el diseño y desarrollo del sitio web y la integración de un sistema de gestión de contenidos.",
+          "description": "Diseño y desarrollo de un sitio web para una empresa del sector de la construcción y el inmobiliario con WordPress, integrando un sistema de gestión de contenidos para facilitar la actualización de las páginas y la administración del contenido del sitio.",
           "tags": [
             "WordPress",
-            "Full-Stack"
+            "CMS",
+            "Diseño responsivo"
           ]
         },
         "pixelForge": {
           "name": "PixelForge",
           "href": "https://pixelforge-eta-gray.vercel.app/",
-          "description": "Editor de imágenes de código abierto que funciona directamente en el navegador, desarrollado con Next.js. Se centra en el procesamiento eficiente de imágenes del lado del cliente mediante la API HTML Canvas, con mejoras continuas en las funcionalidades de edición y la experiencia de usuario.",
+          "description": "Desarrollo de un editor de imágenes de código abierto que funciona directamente en el navegador con Next.js y la API HTML Canvas. El procesamiento de imágenes se realiza en el lado del cliente y ofrece herramientas de edición interactivas sin necesidad de subir las imágenes a un servidor externo.",
           "tags": [
             "Next.js",
-            "Canvas API",
+            "HTML Canvas API",
             "Código abierto"
-          ]
-        },
-        "imaginov": {
-          "name": "Imaginov",
-          "description": "Plataforma SaaS basada en inteligencia artificial, diseñada y desarrollada de forma independiente utilizando Next.js y NestJS. Se centra en la integración de tecnologías de inteligencia artificial, una arquitectura de software escalable y el desarrollo de herramientas de trabajo modernas para desarrolladores. El proyecto es privado y continúa en fase de desarrollo.",
-          "tags": [
-            "Next.js",
-            "NestJS",
-            "Integración de IA"
           ]
         }
       }
@@ -1261,19 +1221,19 @@
     "Achievements": {
       "title": "Logros",
       "items": {
-        "item1": "Contribución al desarrollo y lanzamiento de aplicaciones web en los sectores de la educación, la gestión energética y los sistemas de pago.",
-        "item2": "Desarrollo de aplicaciones web completas que abarcan frontend y backend utilizando Next.js, NestJS, React y Laravel.",
-        "item3": "Ejecución de proyectos digitales y colaboración con clientes y empresas en Arabia Saudita y Turquía.",
-        "item4": "Participación en distintas etapas del desarrollo de software, desde el análisis de requisitos y el diseño de soluciones hasta el desarrollo, las pruebas y el despliegue.",
-        "item5": "Exploración y aplicación de tecnologías de inteligencia artificial e integración de modelos de lenguaje de gran tamaño (LLMs) en aplicaciones web."
+        "item1": "Experiencia práctica en el desarrollo de soluciones de software para sectores diversos, como la educación, la gestión de la energía y los sistemas de pago en línea.",
+        "item2": "Contribución al desarrollo y la reconstrucción de sistemas y aplicaciones existentes, mejorando su arquitectura técnica según las necesidades del negocio.",
+        "item3": "Trabajo en proyectos y colaboraciones técnicas en entornos laborales saudíes y turcos, atendiendo requisitos y necesidades empresariales variados.",
+        "item4": "Experiencia con múltiples tecnologías y frameworks, entre ellos JavaScript, TypeScript, React, Next.js, Node.js, NestJS y Laravel.",
+        "item5": "Ampliación de la experiencia en el uso de herramientas de IA y modelos de lenguaje de gran tamaño (LLM) en los flujos de trabajo de desarrollo y en la creación de aplicaciones."
       }
     },
     "Contact": {
       "label": "Contacto",
       "title": "Construyamos algo",
-      "highlight": "increíble juntos",
-      "description": "Estoy abierto a oportunidades profesionales en el ámbito de la ingeniería de software y a colaboraciones freelance en proyectos digitales. Si buscas un ingeniero de software para incorporarlo a tu equipo o deseas desarrollar tu proyecto, estaré encantado de ponerme en contacto contigo.",
-      "emailLabel": "Enviar un correo electrónico a {email}",
+      "highlight": "genial juntos",
+      "description": "Abierto a oportunidades laborales en ingeniería de software y a colaboraciones freelance en proyectos digitales. Si buscas un ingeniero de software para tu equipo o quieres desarrollar tu proyecto, estaré encantado de hablar contigo.",
+      "emailLabel": "Enviar un correo a {email}",
       "githubLabel": "Visitar el perfil de GitHub de Halim Shabalout",
       "linkedinLabel": "Visitar el perfil de LinkedIn de Halim Shabalout",
       "location": "Yeda, Arabia Saudita"
@@ -1281,7 +1241,7 @@
     "Footer": {
       "name": "Halim Shabalout",
       "copyright": "Todos los derechos reservados.",
-      "builtWith": "Desarrollado con Next.js y Tailwind CSS"
+      "builtWith": "Creado con Next.js y Tailwind CSS"
     }
   }
 }
