@@ -42,6 +42,10 @@ export default function Hero() {
   const location = getTranslation("location", profile.location);
   const status = getTranslation("status", profile.status);
   const heroBio = getTranslation("heroBio", profile.heroBio);
+  const yearsOfExperience = getTranslation(
+    "yearsOfExperience",
+    profile.yearsOfExperience
+  );
 
   return (
     <section
@@ -63,11 +67,11 @@ export default function Hero() {
         <motion.div variants={container} initial="hidden" animate="show">
           <motion.div
             variants={item}
-            className="mb-5 inline-flex items-center gap-2 rounded-full border border-mint/30 bg-mint/10 px-3 py-1 text-xs font-medium text-mint"
+            className="mb-5 inline-flex flex-wrap items-center gap-2 rounded-full border border-mint/30 bg-mint/10 px-3 py-1 text-xs font-medium text-mint"
           >
             <span
               aria-hidden="true"
-              className="h-1.5 w-1.5 rounded-full bg-mint"
+              className="h-1.5 w-1.5 shrink-0 rounded-full bg-mint"
             />
             {status} &middot; {location}
           </motion.div>
@@ -80,17 +84,20 @@ export default function Hero() {
             {name}
           </motion.h1>
 
-          <motion.p
-            variants={item}
-            className="mt-3 text-xl font-medium text-accent-pale sm:text-2xl"
-          >
-            {title} &middot; {subtitle}
-          </motion.p>
+          <motion.div variants={item} className="mt-4 space-y-2">
+            <p className="text-xl font-semibold text-accent-pale sm:text-2xl">
+              {title}
+            </p>
+
+            <p className="max-w-xl text-sm font-medium leading-relaxed text-muted-foreground sm:text-base">
+              {subtitle}
+            </p>
+          </motion.div>
 
           <motion.p
             variants={item}
             dir="auto"
-            className="mt-5 max-w-md text-[15px] leading-relaxed text-muted-foreground"
+            className="mt-5 max-w-lg text-[15px] leading-8 text-muted-foreground"
           >
             {heroBio}
           </motion.p>
@@ -188,7 +195,7 @@ export default function Hero() {
                 {"\n"}
                 {"  "}experience:{" "}
                 <span className="text-[#6fcf97]">
-                  &quot;{getTranslation("yearsOfExperience", profile.yearsOfExperience)}&quot;
+                  &quot;{yearsOfExperience}&quot;
                 </span>
                 ,
                 {"\n"}

@@ -10,14 +10,15 @@ import {
 } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import localFont from "next/font/local";
+import { Cairo } from "next/font/google";
 
-const cairo = localFont({
-  src: "../../public/fonts/Cairo-VariableFont_slnt,wght.ttf",
-  display: "swap",
+const cairo = Cairo({
+  subsets: ["arabic", "latin"],
   variable: "--font-cairo",
-  weight: "100 1000",
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
 });
+
 
 const siteUrl = "https://halim-portfolio.vercel.app";
 const siteName = "Halim Shabalout Portfolio";

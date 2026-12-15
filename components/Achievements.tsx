@@ -38,7 +38,7 @@ export default function Achievements() {
       <RevealGroup className="grid gap-4 sm:grid-cols-2" stagger={0.08}>
         {achievements.map((achievement, index) => (
           <motion.article
-            key={achievement.text}
+            key={index}
             variants={revealItem}
             className="flex gap-4 rounded-2xl border border-border bg-card p-5"
           >
@@ -50,10 +50,7 @@ export default function Achievements() {
             </span>
 
             <p className="text-[14.5px] leading-relaxed text-muted-foreground">
-              {getTranslation(
-                `items.item${index + 1}`,
-                achievement.text
-              )}
+              {getTranslation(`items.item${index + 1}`, achievement.text)}
             </p>
           </motion.article>
         ))}

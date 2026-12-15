@@ -22,25 +22,46 @@ export const skills = [
     category: "Frontend",
     items: [
       "TypeScript",
+      "JavaScript (ES6+)",
       "React.js",
       "Next.js",
-      "JavaScript (ES6+)",
       "Redux",
+      "Tailwind CSS",
+      "shadcn/ui",
       "SSR",
       "SSG",
     ],
   },
   {
     category: "Backend",
-    items: ["NestJS", "Node.js", "Laravel", "RESTful APIs"],
+    items: [
+      "Node.js",
+      "NestJS",
+      "Laravel",
+      "RESTful APIs",
+      "Python",
+    ],
   },
   {
     category: "Database & ORM",
-    items: ["PostgreSQL", "MySQL", "Prisma", "TypeORM"],
+    items: [
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Redis",
+      "Prisma",
+      "TypeORM",
+    ],
   },
   {
     category: "DevOps & Cloud",
-    items: ["Docker", "CI/CD", "Vercel", "Git"],
+    items: [
+      "Docker",
+      "CI/CD",
+      "Vercel",
+      "Git",
+      "GitHub",
+    ],
   },
   {
     category: "Practices",
@@ -49,25 +70,28 @@ export const skills = [
       "SOLID Principles",
       "Jest",
       "React Testing Library",
-      "WordPress",
+      "Agile / Scrum",
     ],
   },
   {
     category: "Other",
-    items: ["AI-Augmented Development", "Prompt Engineering", "Agile / Scrum"],
+    items: [
+      "WordPress",
+      "AI-Augmented Development",
+      "Prompt Engineering",
+    ],
   },
 ];
 
 export const experience = [
   {
+    id: "freelance",
     role: "Freelance Software Developer & Independent Projects",
     company: "Freelance",
     website: null,
     location: "Jeddah, Saudi Arabia",
     dates: "September 2024 – Present",
-
     projects: [],
-
     points: [
       "Designed and developed full-stack web applications, from requirements analysis and technical architecture design to development, testing, and deployment.",
       "Used AI tools, large language models (LLMs), and prompt engineering to improve software development workflows, accelerate feature development, and assist with debugging and technical research.",
@@ -75,12 +99,12 @@ export const experience = [
     ],
   },
   {
+    id: "aarti",
     role: "Software Engineer",
     company: "Aarti Muhendislik",
     website: "https://aartimuhendislik.com/index-en.html",
     location: "Mersin, Türkiye",
     dates: "October 2023 – September 2024",
-
     projects: [
       {
         name: "Intel 50001",
@@ -90,7 +114,6 @@ export const experience = [
         type: "private",
       },
     ],
-
     points: [
       "Developed an energy management system for Esan, a subsidiary of the Eczacıbaşı Group, by building RESTful APIs with Laravel and interactive dashboards using React.js and Redux.",
       "Configured the development environment with Docker, helping reduce environment setup issues and accelerate the onboarding of new developers.",
@@ -98,12 +121,12 @@ export const experience = [
     ],
   },
   {
+    id: "paracim",
     role: "Software Project Manager",
     company: "Paracim",
     website: "https://paracim.com.tr/",
     location: "Konya, Türkiye",
     dates: "May 2023 – September 2023",
-
     projects: [
       {
         name: "Tahsilate",
@@ -113,7 +136,6 @@ export const experience = [
         type: "product",
       },
     ],
-
     points: [
       "Led the software development effort and contributed to rebuilding the Virtual POS platform from the ground up using Laravel and Vue.js, through to the launch of the new version.",
       "Organized and distributed development tasks among team members and monitored their execution, while coordinating technical requirements and project development milestones.",
@@ -121,14 +143,13 @@ export const experience = [
     ],
   },
   {
+    id: "logicalDefense",
     role: "Full-Stack Developer",
     company: "Logical Defense",
     website: "https://www.logdef.com/",
     location: "Elazığ, Türkiye",
     dates: "April 2022 – April 2023",
-
     projects: [],
-
     points: [
       "Designed and developed a comprehensive e-learning platform for managing lessons, exams, and assignments, using Laravel 8 for the backend and Angular 14 for the frontend.",
       "Designed and documented RESTful APIs to support real-time content delivery and track user progress.",
@@ -141,7 +162,7 @@ export const projects = [
   {
     name: "Jeddah Marble",
     description:
-      "A comprehensive digital platform for a marble supply company, built with Next.js, NestJS, PostgreSQL, and Prisma. It includes a custom content and product management system, responsive interfaces, and communication integrations that make it easier to receive customer inquiries.",
+      "A digital platform for a marble supply company, built with Next.js, NestJS, PostgreSQL, and Prisma. It features a custom content and product management system, responsive interfaces, and communication integrations for handling customer inquiries.",
     tags: ["Next.js", "NestJS", "PostgreSQL", "Prisma"],
     href: "https://jeddahmarble.com/",
     status: "Live",
@@ -149,7 +170,7 @@ export const projects = [
   {
     name: "Etimad Point",
     description:
-      "An integrated business platform designed and developed with Next.js, NestJS, and MySQL, featuring responsive user interfaces, RESTful APIs, and a scalable backend architecture to support digital content and business workflows.",
+      "A business platform designed and developed with Next.js, NestJS, and MySQL, featuring responsive user interfaces, RESTful APIs, and a backend architecture supporting digital content and business workflows.",
     tags: ["Next.js", "NestJS", "MySQL", "REST API", "Arabic / English"],
     href: "https://etimadpoint.cloud/ar",
     status: "Live",
@@ -157,55 +178,46 @@ export const projects = [
   {
     name: "Makkah Orthodontist",
     description:
-      "A website for a specialized orthodontic center, developed with Next.js and support for Arabic and English. It includes service and doctor information pages, visual content, and SEO and performance optimizations to help patients access information and services.",
+      "A website for a specialized orthodontic center, developed with Next.js and supporting Arabic and English. It features service and doctor information pages, visual content, and SEO and performance optimizations.",
     tags: ["Next.js", "Responsive Design", "SEO", "Arabic / English"],
     href: "https://makkahorthodontist.com/ar",
     status: "Live",
   },
   {
-    name: "Bonian Al Fakh amah",
+    name: "Bonian Alfakhamah",
     description:
-      "A complete website for a company operating in the construction and real estate sectors, including website design and development and content management system integration.",
-    tags: ["WordPress", "Full-Stack"],
+      "A website for a company operating in the construction and real estate sectors, covering website design and development, with an integrated content management system for managing website content.",
+    tags: ["WordPress", "CMS", "Responsive Design"],
     href: "https://bonianalfakhamah.com/",
     status: "Live",
   },
   {
     name: "PixelForge",
     description:
-      "An open-source image editor that runs directly in the browser, built with Next.js. It focuses on efficient client-side image processing using the HTML Canvas API, with ongoing improvements to editing capabilities and user experience.",
-    tags: ["Next.js", "Canvas API", "Open Source"],
+      "An open-source image editor that runs directly in the browser, built with Next.js and the HTML Canvas API. It enables client-side image processing and interactive editing without requiring images to be uploaded to an external server.",
+    tags: ["Next.js", "HTML Canvas API", "Open Source"],
     href: "https://pixelforge-eta-gray.vercel.app/",
     status: "Active Development",
-  },
-  {
-    name: "Imaginov",
-    description:
-      "An AI-powered SaaS platform being independently designed and developed with Next.js and NestJS. It focuses on integrating AI technologies, building a scalable software architecture, and developing modern productivity tools for developers. The project is private and remains under development.",
-    tags: ["Next.js", "NestJS", "AI Integration"],
-    href: null,
-    status: "Private",
   },
 ];
 
 export const achievements = [
   {
-    text: "Contributed to the development and launch of web applications in the education, energy management, and payment systems sectors.",
+    text: "Gained practical experience developing software solutions across multiple sectors, including education, energy management, and electronic payment systems.",
   },
   {
-    text: "Developed full-stack web applications using Next.js, NestJS, React, and Laravel.",
+    text: "Contributed to the development and rebuilding of existing systems and applications, improving their technical architecture to meet business requirements.",
   },
   {
-    text: "Delivered digital projects and collaborated with clients and companies in Saudi Arabia and Türkiye.",
+    text: "Worked on software projects and technical collaborations in Saudi Arabia and Türkiye, addressing diverse business requirements.",
   },
   {
-    text: "Participated in various stages of software development, from requirements analysis and solution design to development, testing, and deployment.",
+    text: "Built experience across multiple technologies and frameworks, including JavaScript, TypeScript, React, Next.js, Node.js, NestJS, and Laravel.",
   },
   {
-    text: "Explored and applied AI technologies and integrated large language models (LLMs) into web applications.",
+    text: "Expanded experience in applying AI tools and large language models (LLMs) to software development workflows and application development.",
   },
 ];
-
 
 export const education = {
   school: "Firat University — Elazig, Turkiye",

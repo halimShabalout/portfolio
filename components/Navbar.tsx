@@ -1,7 +1,8 @@
+
 "use client";
 
 import { useEffect, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import { Menu, X, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -9,6 +10,12 @@ import { LangToggle } from "@/components/lang-toggle";
 
 export default function Navbar() {
   const t = useTranslations("Navbar");
+  const locale = useLocale();
+
+  const cvFile =
+    locale === "ar"
+      ? "/Halim_Shabalout_Software_Engineer_CV_AR.pdf"
+      : "/Halim_Shabalout_Software_Engineer_CV.pdf";
 
   const links = [
     { label: t("about"), href: "#about" },
@@ -42,7 +49,7 @@ export default function Navbar() {
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <a
           href="#top"
-          className="group relative flex flex-col w-fit text-foreground"
+          className="group relative flex w-fit flex-col text-foreground"
         >
           <span className="text-sm font-semibold tracking-tight transition-colors duration-300 group-hover:text-accent">
             {t("brandName")}
@@ -70,7 +77,7 @@ export default function Navbar() {
           <LangToggle />
 
           <Button asChild size="sm">
-            <a href="/Halim_Shabalout_CV.pdf" download>
+            <a href={cvFile} download>
               <Download size={15} />
               {t("resume")}
             </a>
@@ -110,7 +117,7 @@ export default function Navbar() {
             ))}
 
             <Button asChild size="sm" className="w-fit">
-              <a href="/Halim_Shabalout_CV.pdf" download>
+              <a href={cvFile} download>
                 <Download size={15} />
                 {t("resume")}
               </a>

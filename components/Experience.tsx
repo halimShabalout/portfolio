@@ -4,20 +4,7 @@ import { Briefcase, ExternalLink, FolderKanban } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Reveal } from "@/components/Reveal";
 import { experience } from "@/lib/data";
-import type { TranslatedJob } from "@/lib/types";
-
-type ProjectType = "product" | "personal" | "private";
-
-type ExperienceProject = {
-  name: string;
-  description: string;
-  url: string | null;
-  type: ProjectType;
-};
-
-type ExtendedTranslatedJob = TranslatedJob & {
-  projects?: ExperienceProject[];
-};
+import type { TranslatedJob, ExperienceItem, ProjectType } from "@/lib/types";
 
 const projectTypeFallback: Record<ProjectType, string> = {
   product: "Product",
@@ -54,17 +41,10 @@ export default function Experience() {
       </Reveal>
 
       {/* Experience Timeline */}
-      <div className="relative border-l border-border pl-8">
-        {experience.map((job, index) => {
-          const jobKey = {
-            "Freelance Developer & Independent Projects": "freelance",
-            "Software Engineer": "aarti",
-            "Project Manager": "paracim",
-            "Full-Stack Developer": "logicalDefense",
-          }[job.role];
-
-          const translatedJob = jobKey
-            ? (t.raw(`jobs.${jobKey}`) as ExtendedTranslatedJob)
+      <div className="relative border-s border-border ps-8">
+        {(experience as ExperienceItem[]).map((job, index) => {
+          const translatedJob = t.has(`jobs.${job.id}`)
+            ? (t.raw(`jobs.${job.id}`) as TranslatedJob)
             : undefined;
 
           // Translated content with data fallback
@@ -82,7 +62,7 @@ export default function Experience() {
 
           return (
             <Reveal
-              key={`${job.role}-${job.company}`}
+              key={job.id}
               delay={index * 0.06}
               className="pb-12 last:pb-0"
             >
@@ -90,7 +70,7 @@ export default function Experience() {
                 {/* Timeline Marker */}
                 <span
                   aria-hidden="true"
-                  className="absolute -left-[2.05rem] mt-1.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border-2 border-background bg-accent-pale"
+                  className="absolute -inset-s-9.75 top-1.5 flex h-3.5 w-3.5 items-center justify-center rounded-full border-2 border-background bg-accent-pale"
                 >
                   <Briefcase size={8} className="text-background opacity-0" />
                 </span>
